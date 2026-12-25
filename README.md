@@ -1,6 +1,12 @@
-# labski
+<h1>
+  <a name="labski"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/labski-compact.jpg">
+    <img src="docs/brand/labski.jpg" width="100%" alt="Labski — Repeat the experiment.">
+  </picture>
+</h1>
 
-labski publishes reproducible experiments on local AI hardware. Each research scope keeps its own code, hardware assumptions and results.
+**Labski** collects experiments you can repeat on local AI hardware. Each study includes its code, hardware requirements and results. [See the DGX Spark measurements](#measured-on-dgx-spark).
 
 | Research scope | First platform | What you can reproduce |
 | --- | --- | --- |
