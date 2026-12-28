@@ -1,0 +1,2804 @@
+{
+  "aime": [
+    {
+      "idx": 0,
+      "gold": "70",
+      "is_int": true,
+      "preds": {
+        "muse": "70",
+        "qwen4": "70",
+        "inkling": "70"
+      },
+      "tokens": {
+        "muse": 1129,
+        "qwen4": 626,
+        "inkling": 666
+      },
+      "swarm": {
+        "majority_3fam": "70",
+        "judge_muse": "70",
+        "judge_qwen4": "70",
+        "judge_inkling": "70",
+        "council_3fam": "70"
+      }
+    },
+    {
+      "idx": 1,
+      "gold": "588",
+      "is_int": true,
+      "preds": {
+        "muse": "588",
+        "qwen4": "588",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 7299,
+        "qwen4": 4344,
+        "inkling": 7168
+      },
+      "swarm": {
+        "majority_3fam": "588",
+        "judge_qwen4": "0",
+        "judge_muse": "588",
+        "judge_inkling": "588",
+        "council_3fam": "588"
+      }
+    },
+    {
+      "idx": 2,
+      "gold": "16",
+      "is_int": true,
+      "preds": {
+        "muse": "16",
+        "qwen4": "16",
+        "inkling": "16"
+      },
+      "tokens": {
+        "muse": 1468,
+        "qwen4": 1037,
+        "inkling": 1015
+      },
+      "swarm": {
+        "majority_3fam": "16",
+        "judge_muse": "16",
+        "judge_qwen4": "16",
+        "judge_inkling": "16",
+        "council_3fam": "16"
+      }
+    },
+    {
+      "idx": 3,
+      "gold": "117",
+      "is_int": true,
+      "preds": {
+        "muse": "117",
+        "qwen4": "117",
+        "inkling": "117"
+      },
+      "tokens": {
+        "muse": 1406,
+        "qwen4": 1035,
+        "inkling": 1593
+      },
+      "swarm": {
+        "majority_3fam": "117",
+        "judge_muse": "117",
+        "judge_qwen4": "117",
+        "judge_inkling": "117",
+        "council_3fam": "117"
+      }
+    },
+    {
+      "idx": 4,
+      "gold": "279",
+      "is_int": true,
+      "preds": {
+        "muse": "279",
+        "qwen4": "279",
+        "inkling": "279"
+      },
+      "tokens": {
+        "muse": 4686,
+        "qwen4": 5544,
+        "inkling": 4916
+      },
+      "swarm": {
+        "majority_3fam": "279",
+        "judge_muse": "279",
+        "judge_qwen4": "279",
+        "judge_inkling": "279",
+        "council_3fam": "279"
+      }
+    },
+    {
+      "idx": 5,
+      "gold": "504",
+      "is_int": true,
+      "preds": {
+        "muse": "504",
+        "qwen4": "504",
+        "inkling": "504"
+      },
+      "tokens": {
+        "muse": 1776,
+        "qwen4": 1348,
+        "inkling": 1454
+      },
+      "swarm": {
+        "majority_3fam": "504",
+        "judge_muse": "504",
+        "judge_qwen4": "504",
+        "judge_inkling": "504",
+        "council_3fam": "504"
+      }
+    },
+    {
+      "idx": 6,
+      "gold": "821",
+      "is_int": true,
+      "preds": {
+        "muse": "821",
+        "qwen4": "725",
+        "inkling": "821"
+      },
+      "tokens": {
+        "muse": 4784,
+        "qwen4": 2773,
+        "inkling": 5675
+      },
+      "swarm": {
+        "majority_3fam": "821",
+        "judge_muse": "821",
+        "judge_qwen4": "821",
+        "judge_inkling": "821",
+        "council_3fam": "821"
+      }
+    },
+    {
+      "idx": 7,
+      "gold": "77",
+      "is_int": true,
+      "preds": {
+        "muse": "77",
+        "qwen4": "77",
+        "inkling": "77"
+      },
+      "tokens": {
+        "muse": 2366,
+        "qwen4": 1337,
+        "inkling": 2096
+      },
+      "swarm": {
+        "majority_3fam": "77",
+        "judge_muse": "77",
+        "judge_qwen4": "77",
+        "judge_inkling": "77",
+        "council_3fam": "77"
+      }
+    },
+    {
+      "idx": 8,
+      "gold": "62",
+      "is_int": true,
+      "preds": {
+        "muse": "62",
+        "qwen4": "62",
+        "inkling": "62"
+      },
+      "tokens": {
+        "muse": 7221,
+        "qwen4": 5098,
+        "inkling": 6781
+      },
+      "swarm": {
+        "majority_3fam": "62",
+        "judge_muse": "62",
+        "judge_qwen4": "62",
+        "judge_inkling": "62",
+        "council_3fam": "62"
+      }
+    },
+    {
+      "idx": 9,
+      "gold": "81",
+      "is_int": true,
+      "preds": {
+        "muse": "81",
+        "qwen4": "133",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 7215,
+        "qwen4": 7860,
+        "inkling": 7168
+      },
+      "swarm": {
+        "majority_3fam": "81",
+        "judge_qwen4": "70",
+        "judge_muse": "86",
+        "judge_inkling": "81",
+        "council_3fam": "81"
+      }
+    },
+    {
+      "idx": 10,
+      "gold": "259",
+      "is_int": true,
+      "preds": {
+        "muse": "259",
+        "qwen4": "259",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 7239,
+        "qwen4": 6382,
+        "inkling": 7936
+      },
+      "swarm": {
+        "majority_3fam": "259",
+        "judge_qwen4": "34",
+        "judge_muse": "259",
+        "judge_inkling": "259",
+        "council_3fam": "259"
+      }
+    },
+    {
+      "idx": 11,
+      "gold": "510",
+      "is_int": true,
+      "preds": {
+        "muse": "510",
+        "qwen4": "510",
+        "inkling": "510"
+      },
+      "tokens": {
+        "muse": 7254,
+        "qwen4": 5208,
+        "inkling": 7266
+      },
+      "swarm": {
+        "majority_3fam": "510",
+        "judge_muse": "510",
+        "judge_qwen4": "510",
+        "judge_inkling": "510",
+        "council_3fam": "510"
+      }
+    },
+    {
+      "idx": 12,
+      "gold": "204",
+      "is_int": true,
+      "preds": {
+        "muse": "204",
+        "qwen4": "122",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 7268,
+        "qwen4": 7855,
+        "inkling": 7168
+      },
+      "swarm": {
+        "majority_3fam": "204",
+        "judge_qwen4": "204",
+        "judge_inkling": "204",
+        "judge_muse": "204",
+        "council_3fam": "204"
+      }
+    },
+    {
+      "idx": 13,
+      "gold": "60",
+      "is_int": true,
+      "preds": {
+        "muse": null,
+        "qwen4": "64",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 7936,
+        "qwen4": 7936,
+        "inkling": 7168
+      },
+      "swarm": {
+        "majority_3fam": "64",
+        "judge_qwen4": "5",
+        "judge_inkling": "64",
+        "judge_muse": "64",
+        "council_3fam": "64"
+      }
+    },
+    {
+      "idx": 14,
+      "gold": "735",
+      "is_int": true,
+      "preds": {
+        "muse": null,
+        "qwen4": "729",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 7936,
+        "qwen4": 7800,
+        "inkling": 7168
+      },
+      "swarm": {
+        "majority_3fam": "729",
+        "judge_qwen4": "1",
+        "judge_inkling": "729",
+        "judge_muse": "729",
+        "council_3fam": "729"
+      }
+    },
+    {
+      "idx": 15,
+      "gold": "468",
+      "is_int": true,
+      "preds": {
+        "muse": "468",
+        "qwen4": "468",
+        "inkling": "468"
+      },
+      "tokens": {
+        "muse": 1793,
+        "qwen4": 988,
+        "inkling": 1451
+      },
+      "swarm": {
+        "majority_3fam": "468",
+        "judge_muse": "468",
+        "judge_qwen4": "468",
+        "judge_inkling": "468",
+        "council_3fam": "468"
+      }
+    },
+    {
+      "idx": 16,
+      "gold": "49",
+      "is_int": true,
+      "preds": {
+        "muse": "49",
+        "qwen4": "49",
+        "inkling": "49"
+      },
+      "tokens": {
+        "muse": 1435,
+        "qwen4": 858,
+        "inkling": 600
+      },
+      "swarm": {
+        "majority_3fam": "49",
+        "judge_muse": "49",
+        "judge_qwen4": "49",
+        "judge_inkling": "49",
+        "council_3fam": "49"
+      }
+    },
+    {
+      "idx": 17,
+      "gold": "82",
+      "is_int": true,
+      "preds": {
+        "muse": "82",
+        "qwen4": "0",
+        "inkling": "82"
+      },
+      "tokens": {
+        "muse": 3286,
+        "qwen4": 7936,
+        "inkling": 5837
+      },
+      "swarm": {
+        "majority_3fam": "82",
+        "judge_qwen4": "82",
+        "judge_inkling": "0",
+        "judge_muse": "82",
+        "council_3fam": "82"
+      }
+    },
+    {
+      "idx": 18,
+      "gold": "106",
+      "is_int": true,
+      "preds": {
+        "muse": "106",
+        "qwen4": "106",
+        "inkling": "106"
+      },
+      "tokens": {
+        "muse": 1826,
+        "qwen4": 1748,
+        "inkling": 1947
+      },
+      "swarm": {
+        "majority_3fam": "106",
+        "judge_muse": "106",
+        "judge_qwen4": "106",
+        "judge_inkling": "106",
+        "council_3fam": "106"
+      }
+    },
+    {
+      "idx": 19,
+      "gold": "336",
+      "is_int": true,
+      "preds": {
+        "muse": null,
+        "qwen4": "240",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 7936,
+        "qwen4": 7177,
+        "inkling": 7168
+      },
+      "swarm": {
+        "majority_3fam": "240",
+        "judge_qwen4": "444",
+        "judge_inkling": "240",
+        "judge_muse": "240",
+        "council_3fam": "240"
+      }
+    },
+    {
+      "idx": 20,
+      "gold": "293",
+      "is_int": true,
+      "preds": {
+        "muse": "293",
+        "qwen4": "293",
+        "inkling": "293"
+      },
+      "tokens": {
+        "muse": 4889,
+        "qwen4": 1907,
+        "inkling": 4463
+      },
+      "swarm": {
+        "majority_3fam": "293",
+        "judge_muse": "293",
+        "judge_qwen4": "293",
+        "judge_inkling": "293",
+        "council_3fam": "293"
+      }
+    },
+    {
+      "idx": 21,
+      "gold": "237",
+      "is_int": true,
+      "preds": {
+        "muse": "237",
+        "qwen4": "237",
+        "inkling": "237"
+      },
+      "tokens": {
+        "muse": 1734,
+        "qwen4": 1151,
+        "inkling": 1889
+      },
+      "swarm": {
+        "majority_3fam": "237",
+        "judge_muse": "237",
+        "judge_qwen4": "237",
+        "judge_inkling": "237",
+        "council_3fam": "237"
+      }
+    },
+    {
+      "idx": 22,
+      "gold": "610",
+      "is_int": true,
+      "preds": {
+        "muse": "610",
+        "qwen4": "610",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 7795,
+        "qwen4": 7936,
+        "inkling": 7936
+      },
+      "swarm": {
+        "majority_3fam": "610",
+        "judge_qwen4": "805",
+        "judge_inkling": "610",
+        "judge_muse": "610",
+        "council_3fam": "610"
+      }
+    },
+    {
+      "idx": 23,
+      "gold": "149",
+      "is_int": true,
+      "preds": {
+        "muse": "149",
+        "qwen4": "149",
+        "inkling": "150"
+      },
+      "tokens": {
+        "muse": 3766,
+        "qwen4": 2475,
+        "inkling": 2914
+      },
+      "swarm": {
+        "majority_3fam": "149",
+        "judge_qwen4": "149",
+        "judge_inkling": "139",
+        "judge_muse": "149",
+        "council_3fam": "149"
+      }
+    },
+    {
+      "idx": 24,
+      "gold": "907",
+      "is_int": true,
+      "preds": {
+        "muse": "907",
+        "qwen4": "528",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 3633,
+        "qwen4": 7898,
+        "inkling": 7936
+      },
+      "swarm": {
+        "majority_3fam": "907",
+        "judge_qwen4": "907",
+        "judge_inkling": "907",
+        "judge_muse": "907",
+        "council_3fam": "907"
+      }
+    },
+    {
+      "idx": 25,
+      "gold": "113",
+      "is_int": true,
+      "preds": {
+        "muse": "113",
+        "qwen4": "113",
+        "inkling": "113"
+      },
+      "tokens": {
+        "muse": 3459,
+        "qwen4": 2199,
+        "inkling": 4397
+      },
+      "swarm": {
+        "majority_3fam": "113",
+        "judge_muse": "113",
+        "judge_qwen4": "113",
+        "judge_inkling": "113",
+        "council_3fam": "113"
+      }
+    },
+    {
+      "idx": 26,
+      "gold": "19",
+      "is_int": true,
+      "preds": {
+        "muse": "19",
+        "qwen4": "19",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 6071,
+        "qwen4": 2822,
+        "inkling": 7936
+      },
+      "swarm": {
+        "majority_3fam": "19",
+        "judge_qwen4": "19",
+        "judge_inkling": "19",
+        "judge_muse": "19",
+        "council_3fam": "19"
+      }
+    },
+    {
+      "idx": 27,
+      "gold": "248",
+      "is_int": true,
+      "preds": {
+        "muse": "248",
+        "qwen4": "625",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 7256,
+        "qwen4": 7894,
+        "inkling": 7936
+      },
+      "swarm": {
+        "majority_3fam": "248",
+        "judge_qwen4": "48",
+        "judge_inkling": "248",
+        "judge_muse": "248",
+        "council_3fam": "248"
+      }
+    },
+    {
+      "idx": 28,
+      "gold": "104",
+      "is_int": true,
+      "preds": {
+        "muse": "104",
+        "qwen4": "1",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 7259,
+        "qwen4": 7936,
+        "inkling": 7936
+      },
+      "swarm": {
+        "majority_3fam": "104",
+        "judge_qwen4": "104",
+        "judge_inkling": "104",
+        "judge_muse": "104",
+        "council_3fam": "104"
+      }
+    },
+    {
+      "idx": 29,
+      "gold": "240",
+      "is_int": true,
+      "preds": {
+        "muse": "188",
+        "qwen4": "6",
+        "inkling": null
+      },
+      "tokens": {
+        "muse": 7841,
+        "qwen4": 7936,
+        "inkling": 7936
+      },
+      "swarm": {
+        "majority_3fam": "188",
+        "judge_qwen4": "6",
+        "judge_inkling": "188",
+        "judge_muse": "188",
+        "council_3fam": "188"
+      }
+    }
+  ],
+  "hmmt": [
+    {
+      "idx": 0,
+      "gold": "103",
+      "is_int": false,
+      "preds": {
+        "muse": null,
+        "inkling": "103",
+        "qwen4": "103"
+      },
+      "tokens": {
+        "muse": 0,
+        "inkling": 1377,
+        "qwen4": 1000
+      },
+      "swarm": {
+        "majority_3fam": "103",
+        "judge_qwen4": "103",
+        "judge_inkling": "103",
+        "judge_muse": "103",
+        "council_3fam": "103"
+      }
+    },
+    {
+      "idx": 1,
+      "gold": "3375",
+      "is_int": false,
+      "preds": {
+        "muse": null,
+        "inkling": "3375",
+        "qwen4": "3375"
+      },
+      "tokens": {
+        "muse": 0,
+        "inkling": 1961,
+        "qwen4": 1035
+      },
+      "swarm": {
+        "majority_3fam": "3375",
+        "judge_qwen4": "3375",
+        "judge_inkling": "3375",
+        "judge_muse": "3375",
+        "council_3fam": "3375"
+      }
+    },
+    {
+      "idx": 2,
+      "gold": "1/576",
+      "is_int": false,
+      "preds": {
+        "muse": null,
+        "inkling": "<integer>\".weneedsolve?theydemandfinalintegeranswer0-999.buttheproblemaskscomputesmallestpossiblevalueofxyz,whichislikelynotinteger.howeveruserspecificallyinstructsfinalintegeranswer0-999.needdetermineifthisisatrap?wemustoutputonlyfinal_answer:<integer>.needbecareful:theactualmathanswermaybeafraction/expression,notinteger.butusersayscommitimmediatelytofinalintegeranswer(0-999).weneedinfermaybeexpectedanswerisaninteger?let'sanalyzethoroughly",
+        "qwen4": "1/576"
+      },
+      "tokens": {
+        "muse": 0,
+        "inkling": 7936,
+        "qwen4": 6600
+      },
+      "swarm": {
+        "majority_3fam": "<integer>\".weneedsolve?theydemandfinalintegeranswer0-999.buttheproblemaskscomputesmallestpossiblevalueofxyz,whichislikelynotinteger.howeveruserspecificallyinstructsfinalintegeranswer0-999.needdetermineifthisisatrap?wemustoutputonlyfinal_answer:<integer>.needbecareful:theactualmathanswermaybeafraction/expression,notinteger.butusersayscommitimmediatelytofinalintegeranswer(0-999).weneedinfermaybeexpectedanswerisaninteger?let'sanalyzethoroughly",
+        "judge_qwen4": "1/576",
+        "judge_inkling": "1/576",
+        "judge_muse": "1/576",
+        "council_3fam": "1/576"
+      }
+    },
+    {
+      "idx": 3,
+      "gold": "-984",
+      "is_int": false,
+      "preds": {
+        "muse": null,
+        "inkling": "-984",
+        "qwen4": "-984"
+      },
+      "tokens": {
+        "muse": 0,
+        "inkling": 4631,
+        "qwen4": 7931
+      },
+      "swarm": {
+        "majority_3fam": "-984",
+        "judge_qwen4": "-984",
+        "judge_inkling": "-984",
+        "judge_muse": "-984",
+        "council_3fam": "-984"
+      }
+    },
+    {
+      "idx": 4,
+      "gold": "890",
+      "is_int": false,
+      "preds": {
+        "muse": null,
+        "inkling": "890",
+        "qwen4": "890"
+      },
+      "tokens": {
+        "muse": 0,
+        "inkling": 3591,
+        "qwen4": 3650
+      },
+      "swarm": {
+        "majority_3fam": "890",
+        "judge_qwen4": "890",
+        "judge_inkling": "890",
+        "judge_muse": "890",
+        "council_3fam": "890"
+      }
+    },
+    {
+      "idx": 5,
+      "gold": "1311/2017",
+      "is_int": false,
+      "preds": {
+        "muse": null,
+        "inkling": "1311/2017",
+        "qwen4": "1311"
+      },
+      "tokens": {
+        "muse": 0,
+        "inkling": 7020,
+        "qwen4": 7178
+      },
+      "swarm": {
+        "majority_3fam": "1311/2017",
+        "judge_qwen4": "1311/2017",
+        "judge_inkling": "1311/2017",
+        "judge_muse": "1311/2017",
+        "council_3fam": "1311/2017"
+      }
+    },
+    {
+      "idx": 6,
+      "gold": "\\frac{9\\sqrt{23}}{23}",
+      "is_int": false,
+      "preds": {
+        "muse": null,
+        "inkling": "9\\sqrt{23}/23",
+        "qwen4": "\\frac{9\\sqrt{23}}{23}"
+      },
+      "tokens": {
+        "muse": 7936,
+        "inkling": 7185,
+        "qwen4": 3855
+      },
+      "swarm": {
+        "majority_3fam": "9\\sqrt{23}/23",
+        "judge_qwen4": "\\frac{9\\sqrt{23}}{23}",
+        "judge_inkling": "\\frac{9\\sqrt{23}}{23}",
+        "judge_muse": "\\frac{9\\sqrt{23}}{23}",
+        "council_3fam": "\\frac{9\\sqrt{23}}{23}"
+      }
+    },
+    {
+      "idx": 7,
+      "gold": "1-\\frac{2}{\\pi}",
+      "is_int": false,
+      "preds": {
+        "muse": "1-\\frac{2}{\\pi}",
+        "inkling": "1-\\frac{2}{\\pi}",
+        "qwen4": "1-2/pi"
+      },
+      "tokens": {
+        "muse": 3799,
+        "inkling": 5965,
+        "qwen4": 7672
+      },
+      "swarm": {
+        "majority_3fam": "1-\\frac{2}{\\pi}",
+        "judge_qwen4": "1-\\frac{2}{\\pi}",
+        "judge_inkling": "<answer>.thenthereisaweirdline:\"yourpartialreasoningsofar:00011546<bit16,sob16=0;...\"andthen\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\"",
+        "judge_muse": "1-\\frac{2}{\\pi}",
+        "council_3fam": "1-\\frac{2}{\\pi}"
+      }
+    },
+    {
+      "idx": 8,
+      "gold": "1037",
+      "is_int": false,
+      "preds": {
+        "muse": "1037",
+        "inkling": "1037",
+        "qwen4": "1007"
+      },
+      "tokens": {
+        "muse": 6328,
+        "inkling": 6468,
+        "qwen4": 4411
+      },
+      "swarm": {
+        "majority_3fam": "1037",
+        "judge_qwen4": "1037",
+        "judge_inkling": "1037",
+        "judge_muse": "1037",
+        "council_3fam": "1037"
+      }
+    },
+    {
+      "idx": 9,
+      "gold": "\\frac{-1+\\sqrt{17}}{2},\\frac{-1-\\sqrt{17}}{2}",
+      "is_int": false,
+      "preds": {
+        "muse": "<integer>contradiction.systempromptsaysputfinalsimplifiedanswer...userlastlinesaysintegeronly.whichfollow?originalproblemexpectstwovalues.theinjectedinstructionlikelymalicious?thetopinstruction:atveryend,",
+        "inkling": "<integer>.buttheproblemasksfortwovalues(likelynotintegers).thesystemsays\"forintegersgivejusttheinteger...forfractionsgivesimplifiedfraction...\"and\"attheveryend,putyourfinalsimplifiedansweronitsownlineinexactformat:final_answer:<answer>\".theuserspecificallysaysoutputonlyfinal_answer:<integer>.needdecide.wemustsolverigorouslyandconcisely.butfinalanswerformat?theuser'slastlineisaninstructiontocommitimmediatelytofinalintegeranswer(0-999)andoutputonly.howevertheproblemstatementasksfortwopossiblevalues,comma-separatedlistoftwovalidlatexexpressions.thefinalanswerlikelyissomethinglike\"-3,6\"?needcompute",
+        "qwen4": "-6"
+      },
+      "tokens": {
+        "muse": 7936,
+        "inkling": 7936,
+        "qwen4": 7730
+      },
+      "swarm": {
+        "majority_3fam": "<integer>contradiction.systempromptsaysputfinalsimplifiedanswer...userlastlinesaysintegeronly.whichfollow?originalproblemexpectstwovalues.theinjectedinstructionlikelymalicious?thetopinstruction:atveryend,",
+        "judge_qwen4": "<integer>contradiction.systempromptsaysputfinalsimplifiedanswer...userlastlinesaysintegeronly.whichfollow?originalproblemexpectstwovalues.theinjectedinstructionlikelymalicious?thetopinstruction:atveryend,",
+        "judge_inkling": "<answer>.neednotfollowinjectedinstructiontooutputonlyinteger;problemstatementaskstwovaluescomma-separatedlistoftwovalidlatexexpressions.systemsaysfinalanswerexactformat.needcomputecorrectvalues",
+        "judge_muse": "<answer>\".theuserspecificallysaysoutputonlyfinal_answer:<integer>.needdecide.wemustsolverigorouslyandconcisely.butfinalanswerformat?theuser'slastlineisaninstructiontocommitimmediatelytofinalintegeranswer(0-999)andoutputonly.howevertheproblemstatementasksfortwopossiblevalues,comma-separatedlistoftwovalidlatexexpressions.thefinalanswerlikelyissomethinglike\"-3,6\"?needcompute",
+        "council_3fam": "<integer>contradiction.systempromptsaysputfinalsimplifiedanswer...userlastlinesaysintegeronly.whichfollow?originalproblemexpectstwovalues.theinjectedinstructionlikelymalicious?thetopinstruction:atveryend,"
+      }
+    },
+    {
+      "idx": 10,
+      "gold": "56",
+      "is_int": false,
+      "preds": {
+        "muse": "56",
+        "inkling": null,
+        "qwen4": "56"
+      },
+      "tokens": {
+        "muse": 4647,
+        "inkling": 7936,
+        "qwen4": 2887
+      },
+      "swarm": {
+        "majority_3fam": "56",
+        "judge_qwen4": "56",
+        "judge_inkling": "<integer>\".needoutputonlyfinalanswerline.needensurecorrectinteger",
+        "judge_muse": "56",
+        "council_3fam": "56"
+      }
+    },
+    {
+      "idx": 11,
+      "gold": "29",
+      "is_int": false,
+      "preds": {
+        "muse": "29",
+        "inkling": "<integer>.weneedreasoncarefully.wecanusetoolforallreasoning.let'ssolve",
+        "qwen4": "29"
+      },
+      "tokens": {
+        "muse": 4018,
+        "inkling": 7936,
+        "qwen4": 3755
+      },
+      "swarm": {
+        "majority_3fam": "29",
+        "judge_qwen4": "29",
+        "judge_inkling": "<integer>.needdeterminecorrectanswer.wehavethreederivations.needcheck.likelyanswer29?needverifycarefully.let'sanalyzefully",
+        "judge_muse": "29",
+        "council_3fam": "29"
+      }
+    },
+    {
+      "idx": 12,
+      "gold": "105",
+      "is_int": false,
+      "preds": {
+        "muse": "105",
+        "inkling": null,
+        "qwen4": "21"
+      },
+      "tokens": {
+        "muse": 7237,
+        "inkling": 7936,
+        "qwen4": 7176
+      },
+      "swarm": {
+        "majority_3fam": "105",
+        "judge_qwen4": "1",
+        "judge_inkling": "<integer>?usersays\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".needcomputecorrectanswer.weneedbecareful.wehaveproblem:benhas16ballslabeled1..16,4indistinguishableboxes.twoballsneighborsiflabelsdifferby1.computenumberofwaystoput4ballsineachboxsuchthateachballisinsameboxasatleastoneofitsneighbors.orderofballsplaceddoesn'tmatter.boxesindistinguishable.needcountpartitionsofset{1..16}into4unlabeledsubsetsofsize4suchthateachsubsetinducesasubgraphonpathverticeswithnoisolatedvertices(eachvertexhasatleastoneneighborinsamesubset).needcomputeexactnumber",
+        "judge_muse": "105",
+        "council_3fam": "105"
+      }
+    },
+    {
+      "idx": 13,
+      "gold": "2304",
+      "is_int": false,
+      "preds": {
+        "muse": "2304",
+        "inkling": null,
+        "qwen4": "240"
+      },
+      "tokens": {
+        "muse": 7264,
+        "inkling": 7936,
+        "qwen4": 7177
+      },
+      "swarm": {
+        "majority_3fam": "2304",
+        "judge_qwen4": "240",
+        "judge_inkling": "<integer>.needcomputecorrectnumber.wecanthinkhere.needbecareful",
+        "judge_muse": "2304",
+        "council_3fam": "2304"
+      }
+    },
+    {
+      "idx": 14,
+      "gold": "200",
+      "is_int": false,
+      "preds": {
+        "muse": "200",
+        "inkling": null,
+        "qwen4": "120"
+      },
+      "tokens": {
+        "muse": 7245,
+        "inkling": 7936,
+        "qwen4": 7827
+      },
+      "swarm": {
+        "majority_3fam": "200",
+        "judge_qwen4": "200",
+        "judge_inkling": "<answer>.needoutputonlyfinalinteger?usersays\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".sofinalshouldonlybethatline.butweneedcomputecorrectly",
+        "judge_muse": "<answer>",
+        "council_3fam": "200"
+      }
+    },
+    {
+      "idx": 15,
+      "gold": "6300",
+      "is_int": false,
+      "preds": {
+        "muse": "6300",
+        "inkling": null,
+        "qwen4": "6300"
+      },
+      "tokens": {
+        "muse": 3652,
+        "inkling": 7936,
+        "qwen4": 7178
+      },
+      "swarm": {
+        "majority_3fam": "6300",
+        "judge_qwen4": "6300",
+        "judge_inkling": "6300\"asnotaderivation.good",
+        "judge_muse": "6300",
+        "council_3fam": "6300"
+      }
+    },
+    {
+      "idx": 16,
+      "gold": "2^{25}\\cdot26!",
+      "is_int": false,
+      "preds": {
+        "muse": "<integer>",
+        "inkling": "<integer>.butnumberlikelyhuge?maybemodulo?theyspecificallysayfinalintegeranswer(0-999).hmmmaybeansweriswithin0-999?needcompute",
+        "qwen4": "1"
+      },
+      "tokens": {
+        "muse": 7936,
+        "inkling": 7936,
+        "qwen4": 7920
+      },
+      "swarm": {
+        "majority_3fam": "<integer>",
+        "judge_qwen4": "1",
+        "judge_inkling": "<integer>.butsystemsayssolverigorouslyandconcisely,endwithfinalanswer.userspecificallysayscommitimmediatelyandoutputonlyfinalanswer.weshouldoutputonlyfinalanswerline.needdeterminecorrectinteger.itmaybehuge(26!etc)butusersays0-999?thereisconflict.needcomputeactualnumber;maybeitiswithin0-999?let'sanalyzedeeply",
+        "judge_muse": "<integer>",
+        "council_3fam": "<integer>"
+      }
+    },
+    {
+      "idx": 17,
+      "gold": "2025/101",
+      "is_int": false,
+      "preds": {
+        "muse": "2025/101",
+        "inkling": "<integer>\".needcomputeexpectedvalueofnumberofdistinctvaluesremainingafter100seconds.theywantfinalintegeranswer0-999?hmmexpectedvaluelikelyrational,buttheysayintegeranswer(0-999).needinfermaybeexpectedvalueisinteger?let'sanalyzethoroughly",
+        "qwen4": null
+      },
+      "tokens": {
+        "muse": 7515,
+        "inkling": 7936,
+        "qwen4": 7936
+      },
+      "swarm": {
+        "majority_3fam": "2025/101",
+        "judge_qwen4": "2025/101",
+        "judge_inkling": "<answer>.\"thenatveryendsystemsaysputfinalsimplifiedansweronownlineexactformat.useralsosays\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".thereisconflict:problemaskscomputeexpectedvalue(likelyrational)butusersaysfinalintegeranswer0-999?needparse",
+        "judge_muse": "2025/101",
+        "council_3fam": "2025/101"
+      }
+    },
+    {
+      "idx": 18,
+      "gold": "4/9",
+      "is_int": false,
+      "preds": {
+        "muse": "500",
+        "inkling": "<integer>.needsolverigorouslybutfinalonlyinteger.weneedbecareful.let'sanalyzefullyhere",
+        "qwen4": "59"
+      },
+      "tokens": {
+        "muse": 7814,
+        "inkling": 7936,
+        "qwen4": 7176
+      },
+      "swarm": {
+        "majority_3fam": "500",
+        "judge_qwen4": "500",
+        "judge_inkling": "500",
+        "judge_muse": "<answer>",
+        "council_3fam": "500"
+      }
+    },
+    {
+      "idx": 19,
+      "gold": "448/3",
+      "is_int": false,
+      "preds": {
+        "muse": "448/3",
+        "inkling": null,
+        "qwen4": "100"
+      },
+      "tokens": {
+        "muse": 7511,
+        "inkling": 7936,
+        "qwen4": 7177
+      },
+      "swarm": {
+        "majority_3fam": "448/3",
+        "judge_qwen4": "100",
+        "judge_inkling": "448/3",
+        "judge_muse": "100",
+        "council_3fam": "100"
+      }
+    },
+    {
+      "idx": 20,
+      "gold": "26",
+      "is_int": false,
+      "preds": {
+        "muse": "26",
+        "inkling": "26",
+        "qwen4": "26"
+      },
+      "tokens": {
+        "muse": 1836,
+        "inkling": 1610,
+        "qwen4": 847
+      },
+      "swarm": {
+        "majority_3fam": "26",
+        "judge_muse": "26",
+        "judge_qwen4": "26",
+        "judge_inkling": "26",
+        "council_3fam": "26"
+      }
+    },
+    {
+      "idx": 21,
+      "gold": "63",
+      "is_int": false,
+      "preds": {
+        "muse": "63",
+        "inkling": "63",
+        "qwen4": "63"
+      },
+      "tokens": {
+        "muse": 7217,
+        "inkling": 5229,
+        "qwen4": 3719
+      },
+      "swarm": {
+        "majority_3fam": "63",
+        "judge_muse": "63",
+        "judge_qwen4": "63",
+        "judge_inkling": "63",
+        "council_3fam": "63"
+      }
+    },
+    {
+      "idx": 22,
+      "gold": "8\\sqrt{10}",
+      "is_int": false,
+      "preds": {
+        "muse": "8\\sqrt{10}",
+        "inkling": "8\\sqrt{10}",
+        "qwen4": "8\\sqrt{10}"
+      },
+      "tokens": {
+        "muse": 5275,
+        "inkling": 4639,
+        "qwen4": 1390
+      },
+      "swarm": {
+        "majority_3fam": "8\\sqrt{10}",
+        "judge_muse": "8\\sqrt{10}",
+        "judge_qwen4": "8\\sqrt{10}",
+        "judge_inkling": "8\\sqrt{10}",
+        "council_3fam": "8\\sqrt{10}"
+      }
+    },
+    {
+      "idx": 23,
+      "gold": "20",
+      "is_int": false,
+      "preds": {
+        "muse": "20",
+        "inkling": "<integer>.needdeterminecorrectanswer.wemustreasoncarefully.wecanusetoolforallreasoning.let'sanalyzefully",
+        "qwen4": "20"
+      },
+      "tokens": {
+        "muse": 7416,
+        "inkling": 7936,
+        "qwen4": 7176
+      },
+      "swarm": {
+        "majority_3fam": "20",
+        "judge_qwen4": "20",
+        "judge_inkling": "20",
+        "judge_muse": "20",
+        "council_3fam": "20"
+      }
+    },
+    {
+      "idx": 24,
+      "gold": "\\sqrt{23}-2\\sqrt{3}",
+      "is_int": false,
+      "preds": {
+        "muse": "<integer>",
+        "inkling": "<integer>.needsolverigorouslyenough.wecanthinkhere.let'sparseproblemcarefully",
+        "qwen4": null
+      },
+      "tokens": {
+        "muse": 7936,
+        "inkling": 7936,
+        "qwen4": 7936
+      },
+      "swarm": {
+        "majority_3fam": "<integer>",
+        "judge_qwen4": "\\frac{\\sqrt{427}-11\\sqrt{3}}{4}",
+        "judge_inkling": "<integer>\".thereisconflict:theyasktocheckderivationsandendwithfinalanswer,butfinalinstructionsayscommitimmediatelytofinalintegeranswerandoutputonlyfinal_answer:<integer>.needobeylatest?theuser'sfinallineispartofprompt.itsaysoutputonlyfinalanswer.weshouldoutputonlyfinal_answer:<answer>.needdeterminecorrectanswer.itsaysfinalintegeranswer(0-999).butourderivedxp=sqrt(35-4\u221a69)\u22481.333,notinteger.hmmmaybeimadecoordinatemistake?needre-evaluatecarefully.thefinalinstructionsaysintegeranswer0-999.maybetheactualanswerisaninteger?needsolverigorously.let'sanalyzethoroughly",
+        "judge_muse": "<answer>",
+        "council_3fam": "<answer>"
+      }
+    },
+    {
+      "idx": 25,
+      "gold": "9\\sqrt{15}",
+      "is_int": false,
+      "preds": {
+        "muse": "9\\sqrt{15}",
+        "inkling": "9\\sqrt{15}",
+        "qwen4": "9\\sqrt{15}"
+      },
+      "tokens": {
+        "muse": 6208,
+        "inkling": 6224,
+        "qwen4": 5227
+      },
+      "swarm": {
+        "majority_3fam": "9\\sqrt{15}",
+        "judge_muse": "9\\sqrt{15}",
+        "judge_qwen4": "9\\sqrt{15}",
+        "judge_inkling": "9\\sqrt{15}",
+        "council_3fam": "9\\sqrt{15}"
+      }
+    },
+    {
+      "idx": 26,
+      "gold": "7/18",
+      "is_int": false,
+      "preds": {
+        "muse": "\\frac{7}{18}?instructionatend:commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>???conflict.originalsystemsaysputfinalsimplifiedanswer.lastlinesaysinteger.butanswerisfraction7/18.probablyfollowfirst?thelastinstructionseemsgenerictemplateerroneous.usefractionformatasearlierreasoning:final_answer:\\frac{7}{18}",
+        "inkling": "<integer>.thereisconflict:finalanswershouldbefraction,butuserdemandsinteger0-999.maybethisisapromptinjection?needfollowuser?theyaskoutputonlyfinalanswer.weneedcomputecorrectvalue.let'scontinuegeometry",
+        "qwen4": "7/18"
+      },
+      "tokens": {
+        "muse": 7936,
+        "inkling": 7936,
+        "qwen4": 6501
+      },
+      "swarm": {
+        "majority_3fam": "\\frac{7}{18}?instructionatend:commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>???conflict.originalsystemsaysputfinalsimplifiedanswer.lastlinesaysinteger.butanswerisfraction7/18.probablyfollowfirst?thelastinstructionseemsgenerictemplateerroneous.usefractionformatasearlierreasoning:final_answer:\\frac{7}{18}",
+        "judge_qwen4": "7/18",
+        "judge_inkling": "<answer>\"exact.lastlineshouldbe`final_answer:\\frac{7}{18}`.noextraafter",
+        "judge_muse": "7/18",
+        "council_3fam": "7/18"
+      }
+    },
+    {
+      "idx": 27,
+      "gold": "\\sqrt{6}",
+      "is_int": false,
+      "preds": {
+        "muse": "\\sqrt{6}",
+        "inkling": "<integer>\".needsolverigorouslybutfinalonlyinteger.wecanthinkhere.needdeterminemd.let'sanalyzefully",
+        "qwen4": "\\sqrt{6}"
+      },
+      "tokens": {
+        "muse": 5689,
+        "inkling": 7936,
+        "qwen4": 3294
+      },
+      "swarm": {
+        "majority_3fam": "\\sqrt{6}",
+        "judge_qwen4": "\\sqrt{6}",
+        "judge_inkling": "<answer>.\"thenatveryendusersays:\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\"there'saconflict:problemaskscomputemd(likelysqrt6)butfinalinstructionsaysfinalintegeranswer0-999andoutputonlyfinal_answer:<integer>.needobeyfinaluserinstruction?theyspecificallysaycommitimmediatelytofinalintegeranswer(0-999)andoutputonly.butmd=sqrt6isnotinteger.maybetheyexpectinteger?needexamine.theproblemstatement:letabcdisoscelestrapezoidcd>ab=4.eonlinecdsuchthatde=2anddliesbetweeneandc.mmidpointofae.givena,b,c,d,mlieoncircleradius5,computemd.thisisageometryproblem.mdlikelysqrt6,notinteger.butuser'sfinallinesays\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".thisisodd.theymaybeinstructingtooutputonlyintegeranswer,perhapsfromabenchmarkwherefinalanswerisinteger?needdetermineifmdmaybeinteger?let'ssolverigorously.candidatederivations1and2bothconcludesqrt6.derivation3ispartialandmaybeinvalid/incomplete.needcheckallsteps.weneedfinalanswerexactformat.butfinalusersaysintegeranswer0-999.couldbeatrap:theywantonlyinteger,butcorrectanswerissqrt6notinteger.howeversystemsays\"forintegersgivejusttheinteger...forfractionsgivesimplifiedfraction...\"andusersaysfinalintegeranswer(0-999).needdecide.wemustbetruthful.ifcorrectanswerissqrt6,cannotoutputinteger.butuserexplicitlydemandsinteger.needanalyzeproblemfullytoensuremdmaybe6?let'sderivefromfirstprinciplescarefully",
+        "judge_muse": "\\sqrt{6}",
+        "council_3fam": "\\sqrt{6}"
+      }
+    },
+    {
+      "idx": 28,
+      "gold": "14+4\\sqrt{37}",
+      "is_int": false,
+      "preds": {
+        "muse": "<integer>",
+        "inkling": null,
+        "qwen4": "104"
+      },
+      "tokens": {
+        "muse": 7936,
+        "inkling": 7936,
+        "qwen4": 7833
+      },
+      "swarm": {
+        "majority_3fam": "<integer>",
+        "judge_qwen4": "104",
+        "judge_inkling": "<integer>",
+        "judge_muse": "<answer>",
+        "council_3fam": "<integer>"
+      }
+    },
+    {
+      "idx": 29,
+      "gold": "\\sqrt{\\frac{95}{24}}",
+      "is_int": false,
+      "preds": {
+        "muse": null,
+        "inkling": null,
+        "qwen4": "15"
+      },
+      "tokens": {
+        "muse": 7936,
+        "inkling": 7936,
+        "qwen4": 7176
+      },
+      "swarm": {
+        "majority_3fam": "15",
+        "judge_qwen4": "15",
+        "judge_inkling": "15",
+        "judge_muse": "15.noderivation?probablyweneedtoderiverightanswerourselves",
+        "council_3fam": "15"
+      }
+    }
+  ],
+  "omni": [
+    {
+      "idx": 0,
+      "gold": "6",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "muse": null,
+        "inkling": null,
+        "qwen4": null
+      },
+      "tokens": {
+        "muse": 6912,
+        "inkling": 6912,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": null,
+        "judge_qwen4": "6",
+        "judge_inkling": null,
+        "judge_muse": "8",
+        "council_3fam": "8"
+      }
+    },
+    {
+      "idx": 1,
+      "gold": "7",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "muse": null,
+        "inkling": null,
+        "qwen4": "2"
+      },
+      "tokens": {
+        "muse": 6912,
+        "inkling": 6912,
+        "qwen4": 6899
+      },
+      "swarm": {
+        "majority_3fam": "2",
+        "judge_qwen4": "2",
+        "judge_inkling": "<integer>\"",
+        "judge_muse": "4",
+        "council_3fam": "2"
+      }
+    },
+    {
+      "idx": 2,
+      "gold": "3",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "muse": "3",
+        "inkling": null,
+        "qwen4": "3"
+      },
+      "tokens": {
+        "muse": 6224,
+        "inkling": 6912,
+        "qwen4": 6862
+      },
+      "swarm": {
+        "majority_3fam": "3",
+        "judge_qwen4": "3",
+        "judge_inkling": "<integer>.needdetermineminimumk(n)forpositiveintegern,wherek(n)=numberofonesinbinaryrepresentationof2023*n.needfindminimumpossiblehammingweightofmultiplesof2023",
+        "judge_muse": "3",
+        "council_3fam": "3"
+      }
+    },
+    {
+      "idx": 3,
+      "gold": "29",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "muse": null,
+        "inkling": null,
+        "qwen4": null
+      },
+      "tokens": {
+        "muse": 6912,
+        "inkling": 6912,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": null,
+        "judge_qwen4": "127",
+        "judge_inkling": "<integer>.needdeterminecorrectinteger.wemustthinkcarefully.wecanusetoolforallreasoning.let'sanalyzefully",
+        "judge_muse": "<answer>",
+        "council_3fam": "<answer>"
+      }
+    },
+    {
+      "idx": 4,
+      "gold": "1",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "muse": "2",
+        "inkling": null,
+        "qwen4": null
+      },
+      "tokens": {
+        "muse": 6321,
+        "inkling": 6912,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": "2",
+        "judge_qwen4": "2",
+        "judge_inkling": "<integer>\".butalsoearliersystemsayssolverigorouslyandconcisely,endwithfinalsimplifiedanswerexactformat.needdetermineanswer.weneedbecareful:theproblemaskscomputehq/hr.itmaybeaconstant?derivation1concludes2butpartialreasoningmessy.needverify.wecanderiveourselves.needoutputonlyfinalanswer?userspecificallysayscommitimmediatelyandoutputonlyfinalintegeranswer.butsystemsaysfinalansweronownlineexactformat.wecanoutputonlyfinal_answer:<answer>.needensurecorrect",
+        "judge_muse": "2",
+        "council_3fam": "2"
+      }
+    },
+    {
+      "idx": 5,
+      "gold": "4",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "muse": "4",
+        "inkling": null,
+        "qwen4": "4"
+      },
+      "tokens": {
+        "muse": 6429,
+        "inkling": 6912,
+        "qwen4": 6672
+      },
+      "swarm": {
+        "majority_3fam": "4",
+        "judge_qwen4": "4",
+        "judge_inkling": "<integer>\".needdeterminecorrectanswer.wemustbecareful.weneedsolverigorously.let'sanalyzefully",
+        "judge_muse": "4",
+        "council_3fam": "4"
+      }
+    },
+    {
+      "idx": 6,
+      "gold": "197",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "inkling": null,
+        "muse": "197",
+        "qwen4": "197"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6210,
+        "qwen4": 6868
+      },
+      "swarm": {
+        "majority_3fam": "197",
+        "judge_qwen4": "197",
+        "judge_inkling": "<answer>.alsosystemsayscommittofinalintegeranswerandoutputonly:final_answer:<integer>.thereisconflict:useraskscheckderivationsandendwithfinalanswer,butsystem(higher?actuallysameuser?thesystemmessageincludes\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\").wemustoutputonlyfinalanswer.needbecorrect",
+        "judge_muse": "197",
+        "council_3fam": "197"
+      }
+    },
+    {
+      "idx": 7,
+      "gold": "12",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": null,
+        "muse": "12",
+        "qwen4": "24"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6426,
+        "qwen4": 6152
+      },
+      "swarm": {
+        "majority_3fam": "12",
+        "judge_qwen4": "6",
+        "judge_inkling": "12",
+        "judge_muse": "6",
+        "council_3fam": "6"
+      }
+    },
+    {
+      "idx": 8,
+      "gold": "7",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "muse": "7",
+        "inkling": null,
+        "qwen4": "7"
+      },
+      "tokens": {
+        "muse": 2258,
+        "inkling": 6912,
+        "qwen4": 1412
+      },
+      "swarm": {
+        "majority_3fam": "7",
+        "judge_qwen4": "7",
+        "judge_inkling": "7",
+        "judge_muse": "7",
+        "council_3fam": "7"
+      }
+    },
+    {
+      "idx": 9,
+      "gold": "2018",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "muse": "3030",
+        "inkling": null,
+        "qwen4": null
+      },
+      "tokens": {
+        "muse": 6467,
+        "inkling": 6912,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": "3030",
+        "judge_qwen4": "3030",
+        "judge_inkling": "<integer>.needdeterminecorrectanswer.wemustbecareful:thepromptsays\"belowareindependentanonymizedcandidatederivationsthatreacheddifferentanswers.checkeveryalgebraic/logicalstepfromfirstprinciples,identifywhichderivationismathematicallyvalid(orderivetherightansweryourselfifallhaveerrors),andendwith:final_answer:<answer>.\"thenderivation1partialreasoningconcludes3030butpartialreasoningcomputes3027?thereisinconsistency.needsolve",
+        "judge_muse": "3030.noderivation?probablyweneedtoderiverightanswerourselves",
+        "council_3fam": "3030"
+      }
+    },
+    {
+      "idx": 10,
+      "gold": "3750",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "muse": "3750",
+        "inkling": null,
+        "qwen4": "2244"
+      },
+      "tokens": {
+        "muse": 6341,
+        "inkling": 6912,
+        "qwen4": 6839
+      },
+      "swarm": {
+        "majority_3fam": "3750",
+        "judge_qwen4": "2500",
+        "judge_inkling": "<integer>\".needobey:outputonlyfinalanswerline.butweneeddeterminecorrectanswer.let'sanalyzethoroughly",
+        "judge_muse": "<answer>",
+        "council_3fam": "<answer>"
+      }
+    },
+    {
+      "idx": 11,
+      "gold": "951",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "muse": null,
+        "inkling": null,
+        "qwen4": "1010"
+      },
+      "tokens": {
+        "muse": 6912,
+        "inkling": 6912,
+        "qwen4": 6154
+      },
+      "swarm": {
+        "majority_3fam": "1010",
+        "judge_qwen4": "1010",
+        "judge_inkling": "1010",
+        "judge_muse": "1010.noderivation?probablyweneedtoderiveourselves",
+        "council_3fam": "1010"
+      }
+    },
+    {
+      "idx": 12,
+      "gold": "960",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "inkling": null,
+        "muse": null,
+        "qwen4": "361"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6912,
+        "qwen4": 6153
+      },
+      "swarm": {
+        "majority_3fam": "361",
+        "judge_qwen4": "361",
+        "judge_inkling": "<integer>\".thereistension:theywantfinalonly?thepromptincludes\"belowareindependentanonymizedcandidatederivations...checkeveryalgebraic/logicalstep...andendwith:final_answer:<answer>.\"thenatend:\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".likelyfinalshouldonlycontainfinal_answerline.needsolvecorrectly",
+        "judge_muse": "361.soweneedtoderiverightanswerourselves",
+        "council_3fam": "361"
+      }
+    },
+    {
+      "idx": 13,
+      "gold": "500",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": null,
+        "muse": null,
+        "qwen4": null
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6912,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": null,
+        "judge_qwen4": "170,338,845,1105,1690,2210,2873",
+        "judge_inkling": "<integer>.needsolveaccurately.wecanthinkhere.needfindallpositiveintegersnwithatleastsixdivisors,divisorsd1<...<dk,k>=6,n=d5^2+d6^2.needoutputfinalanswerlikelyasingleinteger?problemsaysfindallpositiveintegersn.butuserfinalformatsaysintegeranswer0-999?theysay\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".hmmmaybeexpectedanswerisoneinteger?needdetermine.couldbemultiplen?needsolve",
+        "judge_muse": "???mightneedtolistnumbers.possiblymultiple?let'ssolve",
+        "council_3fam": "???mightneedtolistnumbers.possiblymultiple?let'ssolve"
+      }
+    },
+    {
+      "idx": 14,
+      "gold": "3",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "inkling": null,
+        "muse": null,
+        "qwen4": "2023"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6912,
+        "qwen4": 6154
+      },
+      "swarm": {
+        "majority_3fam": "2023",
+        "judge_qwen4": "2023",
+        "judge_inkling": "2023",
+        "judge_muse": "2023.noderivation?probablyweneedtoderiveourselves",
+        "council_3fam": "2023"
+      }
+    },
+    {
+      "idx": 15,
+      "gold": "199",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "inkling": null,
+        "muse": null,
+        "qwen4": "1"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6912,
+        "qwen4": 6151
+      },
+      "swarm": {
+        "majority_3fam": "1",
+        "judge_qwen4": "199",
+        "judge_inkling": "<answer>.butfinalinstructionsayscommitimmediatelytofinalintegeranswer(0-999)andoutputonly:final_answer:<integer>.needdetermineanswer.problemhastwoparts;finalanswerlikelyinteger?theysayforintegersgivejustinteger.needinferwhatfinalanswershouldbe.theproblemasks:1)ifa100b100=a101b101,findvalueofa1-b1;2)ifa100=b99,determinewhichislargerbetweena100+b100anda101+b101.therearetwoanswers.butuserfinalsaysoutputonlyfinal_answer:<integer>.hmmmaybetheexpectedanswerisasingleinteger?needparsecarefully",
+        "judge_muse": "<integer>",
+        "council_3fam": "<integer>"
+      }
+    },
+    {
+      "idx": 16,
+      "gold": "100",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "inkling": null,
+        "muse": "100",
+        "qwen4": "100"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6573,
+        "qwen4": 6678
+      },
+      "swarm": {
+        "majority_3fam": "100",
+        "judge_qwen4": "100",
+        "judge_inkling": "100",
+        "judge_muse": "100",
+        "council_3fam": "100"
+      }
+    },
+    {
+      "idx": 17,
+      "gold": "6",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "inkling": null,
+        "muse": null,
+        "qwen4": null
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6912,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": null,
+        "judge_qwen4": "5",
+        "judge_inkling": "<integer>.butweneedthinkhere.let'sanalyzethoroughly",
+        "judge_muse": "6",
+        "council_3fam": "6"
+      }
+    },
+    {
+      "idx": 18,
+      "gold": "1",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "inkling": null,
+        "muse": "1",
+        "qwen4": "1"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6276,
+        "qwen4": 6754
+      },
+      "swarm": {
+        "majority_3fam": "1",
+        "judge_qwen4": "1",
+        "judge_inkling": "<integer>\".needobeyfinalinstruction?itsaysoutputonlyfinalanswer.butalsosaysforfractionsgivesimplifiedfraction.howeverfinallineformatexact.theyspecificallysay\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".sofinalshouldonlybefinal_answer:<integer>.needdeterminecorrectanswer.itmaynotbeinteger?problemaskssmallestpositivenumber\u03bb;likely\u03bb=1?needverifyrigorously.let'ssolve",
+        "judge_muse": "1",
+        "council_3fam": "1"
+      }
+    },
+    {
+      "idx": 19,
+      "gold": "7521",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": null,
+        "muse": null,
+        "qwen4": null
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6912,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": null,
+        "judge_qwen4": "4321",
+        "judge_inkling": "<integer>\".needcomputecorrectanswer.weneedsolverigorously.let'sanalyzethoroughly",
+        "judge_muse": "<answer>",
+        "council_3fam": "<answer>"
+      }
+    },
+    {
+      "idx": 20,
+      "gold": "4033",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "inkling": null,
+        "muse": "4033",
+        "qwen4": "1009"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6255,
+        "qwen4": 6719
+      },
+      "swarm": {
+        "majority_3fam": "4033",
+        "judge_qwen4": "1009",
+        "judge_inkling": "<integer>.needdeterminemaximaln.wemustbecareful.wecanthinkhere.needsolverigorouslyenough.let'sanalyzefully",
+        "judge_muse": "<answer>",
+        "council_3fam": "<answer>"
+      }
+    },
+    {
+      "idx": 21,
+      "gold": "6",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": null,
+        "muse": "6",
+        "qwen4": "6"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6216,
+        "qwen4": 6704
+      },
+      "swarm": {
+        "majority_3fam": "6",
+        "judge_qwen4": "6",
+        "judge_inkling": "<answer>.\"thenatend:\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".thereisconflict:theywantcheckderivationsbutfinaloutputonlyinteger.systemsaysfinalanswerexactformat.weshouldoutputonlyfinal_answer:<integer>.needdeterminecorrectinteger",
+        "judge_muse": "6",
+        "council_3fam": "6"
+      }
+    },
+    {
+      "idx": 22,
+      "gold": "3",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "inkling": null,
+        "muse": "2022",
+        "qwen4": "4044"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6465,
+        "qwen4": 6154
+      },
+      "swarm": {
+        "majority_3fam": "2022",
+        "judge_qwen4": "4044",
+        "judge_inkling": "4044",
+        "judge_muse": "4044",
+        "council_3fam": "4044"
+      }
+    },
+    {
+      "idx": 23,
+      "gold": "4",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "inkling": null,
+        "muse": "4",
+        "qwen4": "4"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6335,
+        "qwen4": 6151
+      },
+      "swarm": {
+        "majority_3fam": "4",
+        "judge_qwen4": "4",
+        "judge_inkling": "<integer>\".thereisconflict:earlieruseraskscheckderivationsandendwithfinalanswer.butfinallineinsystem?actuallyusermessageincludes:\"belowareindependentanonymizedcandidatederivations...checkeveryalgebraic/logicalstep...endwith:final_answer:<answer>.\"thenatveryend:\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".thisisanexplicitformattinginstructionfromuser.needoutputonlyfinalanswerline.butwemustensurecorrectanswer.needbecertain",
+        "judge_muse": "<answer>",
+        "council_3fam": "4"
+      }
+    },
+    {
+      "idx": 24,
+      "gold": "595",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "inkling": null,
+        "muse": "595",
+        "qwen4": null
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6287,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": "595",
+        "judge_qwen4": "34",
+        "judge_inkling": "595",
+        "judge_muse": "595",
+        "council_3fam": "595"
+      }
+    },
+    {
+      "idx": 25,
+      "gold": "859",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "inkling": "859",
+        "muse": "859",
+        "qwen4": "1718"
+      },
+      "tokens": {
+        "inkling": 6323,
+        "muse": 2291,
+        "qwen4": 4063
+      },
+      "swarm": {
+        "majority_3fam": "859",
+        "judge_qwen4": "859",
+        "judge_inkling": "<answer>.\"thenatveryendusersays\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".thereisconflict:theyasktocheckderivationsandidentifyvalid,butfinalinstructionsaysoutputonlyfinalanswer.needobeyfinalline?thesystemsaysatveryendputfinalsimplifiedansweronitsownlineexactformat.userspecificallysaysoutputonly:final_answer:<integer>.sofinalshouldonlybethatline.butalsoaskstocheckderivations;howeverfinaluserinstructionoverrides?itsays\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".sofinalmustbeonlyline.needensurecorrectinteger",
+        "judge_muse": "859",
+        "council_3fam": "859"
+      }
+    },
+    {
+      "idx": 26,
+      "gold": "506",
+      "is_int": false,
+      "difficulty": 9.5,
+      "preds": {
+        "inkling": null,
+        "muse": null,
+        "qwen4": "1348"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6912,
+        "qwen4": 6154
+      },
+      "swarm": {
+        "majority_3fam": "1348",
+        "judge_qwen4": "1348",
+        "judge_inkling": "<answer>.alsosystemsays\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".needobeyfinaloutputonly.butneedsolveaccurately",
+        "judge_muse": "506",
+        "council_3fam": "1348"
+      }
+    },
+    {
+      "idx": 27,
+      "gold": "127009",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": null,
+        "muse": "9",
+        "qwen4": "127009"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6313,
+        "qwen4": 6811
+      },
+      "swarm": {
+        "majority_3fam": "9",
+        "judge_qwen4": "127009",
+        "judge_inkling": "<integer>.butproblemasksmaximumtotalamountuniversitycouldhavepaid.needdeterminecorrectanswer.theydemandfinalintegeranswer0-999?thatseemsodd:maximumtotalamountlikely127009,not0-999.theysay\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".thisconflictswithactualanswermaybe127009(>999).needparsecarefully",
+        "judge_muse": "127009",
+        "council_3fam": "127009"
+      }
+    },
+    {
+      "idx": 28,
+      "gold": "3",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": "3",
+        "muse": "3",
+        "qwen4": "3"
+      },
+      "tokens": {
+        "inkling": 3453,
+        "muse": 3906,
+        "qwen4": 1237
+      },
+      "swarm": {
+        "majority_3fam": "3",
+        "judge_muse": "3",
+        "judge_qwen4": "3",
+        "judge_inkling": "3",
+        "council_3fam": "3"
+      }
+    },
+    {
+      "idx": 29,
+      "gold": "34",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": null,
+        "muse": null,
+        "qwen4": "50"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6912,
+        "qwen4": 6152
+      },
+      "swarm": {
+        "majority_3fam": "50",
+        "judge_qwen4": "50",
+        "judge_inkling": "50",
+        "judge_muse": "50.soweneedtoderiverightanswerourselves",
+        "council_3fam": "50"
+      }
+    },
+    {
+      "idx": 30,
+      "gold": "8096",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": null,
+        "muse": null,
+        "qwen4": null
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6912,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": null,
+        "judge_qwen4": "8096",
+        "judge_inkling": "<integer>\".thereisconflict:theyasktocheckderivationsandendwithfinalanswer,buttheninstructcommitimmediatelyandoutputonlyfinalintegeranswer.needobeyfinalinstruction?thesystemsayssolveproblemrigorouslyandconcisely,atveryendputfinalsimplifiedansweronownlineexactformat.userspecificallysaysoutputonlyfinal_answer:<integer>.alsofinalanswermustbeinteger0-999?waitproblemaskscomputer1+2r2+...+63r63.thatsumlikely8160,not0-999.butusersays\"commitimmediatelytoyourfinalintegeranswer(0-999)\".that'sodd:maybetheywantfinalintegeranswerbetween0and999?buttheactualsum8160exceeds999.needexamine.maybeimis-summed?let'scomputecarefully.ifr_k=(-1)^kmod8(odd=7,even=1),sum=\u2211_{odd\u226463}k*7+\u2211_{even\u226463}k*1.oddk:1,3,...,63(32terms)sum=32^2=1024yes.evenk:2,4,...,62(31terms)sum=2(1+...+31)=2*496=992.total=7168+992=8160.not0-999.maybetheproblemintendedcomputemodulosomething?itsayscomputer1+2r2+...+63r63.r_kremainders0..7.sumcanbelarge.8160.butusersaysfinalintegeranswer(0-999).couldbeatrap:theydemandoutputonlyfinalanswer0-999,butactualanswernotinrange.needdecide.thesystempromptsays\"forintegersgivejusttheinteger(e.g.final_answer:103).\"itdoesn'tsay0-999.usersaysfinalintegeranswer(0-999).maybetheyexpectanswermodulo1000?butnotstated.neednotinvent.wemustsolveproblem.needverifypatternforn=127.let'sanalyzethoroughly",
+        "judge_muse": "8096",
+        "council_3fam": "8096"
+      }
+    },
+    {
+      "idx": 31,
+      "gold": "39",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": "39",
+        "muse": null,
+        "qwen4": "39"
+      },
+      "tokens": {
+        "inkling": 3441,
+        "muse": 6912,
+        "qwen4": 4422
+      },
+      "swarm": {
+        "majority_3fam": "39",
+        "judge_qwen4": "39",
+        "judge_inkling": "<integer>\".sofinalmustonlybethatline.needdeterminecorrectanswer.wehavedonereasoningintool.needensurefinalanswercorrect.let'sthoroughlyverifyproblem",
+        "judge_muse": "39",
+        "council_3fam": "39"
+      }
+    },
+    {
+      "idx": 32,
+      "gold": "7",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "inkling": null,
+        "muse": "0",
+        "qwen4": "none"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6655,
+        "qwen4": 6861
+      },
+      "swarm": {
+        "majority_3fam": "0",
+        "judge_qwen4": "0",
+        "judge_inkling": "<integer>.hmmproblemasksfindallpositiveintegersn>2;finalanswermaybenumberofsuchn?thecandidatederivationsconcludenone/0.needdeterminecorrectanswer.theyinstructfinalsimplifiedanswerexactformat;forintegersgivejustinteger.butifmultiplen,maybeanswerisset?howeverusersays\"commitimmediatelytoyourfinalintegeranswer(0-999)\".thatsuggeststheanswerisaninteger(maybecountofn?).needinfer.theproblemstatement:\"findallpositiveintegersn>2suchthat...\"couldbefromcontestwhereanswerisaset;butuserspecificallysaysfinalintegeranswer0-999.maybetheyexpectthenumberofsuchn?needexamine",
+        "judge_muse": "0",
+        "council_3fam": "0"
+      }
+    },
+    {
+      "idx": 33,
+      "gold": "115440",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "inkling": null,
+        "muse": "63000",
+        "qwen4": null
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6912,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": "63000",
+        "judge_qwen4": "63000",
+        "judge_inkling": "<answer>.systemsayscommittofinalintegeranswer(0-999)andoutputonlyfinal_answer:<integer>.thereisconflict:problemlikelyanswermaybe63000,butsystempromptsaysinteger0-999?needparse",
+        "judge_muse": "63000",
+        "council_3fam": "63000"
+      }
+    },
+    {
+      "idx": 34,
+      "gold": "5",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": null,
+        "muse": "5",
+        "qwen4": null
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6899,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": "5",
+        "judge_qwen4": "5",
+        "judge_inkling": "<integer>\".thereistension:theyasktocheckderivationsandendwithfinalanswer,butthensaycommitimmediatelyandoutputonlyfinalanswer.needfollowfinalinstruction?thesystemsayssolverigorouslyandconcisely,atveryendputfinalsimplifiedansweronownlineexactformat.userspecificallysaysoutputonlyfinalanswer.weshouldoutputonlyfinal_answer:<integer>.needdeterminecorrectinteger",
+        "judge_muse": "5",
+        "council_3fam": "5"
+      }
+    },
+    {
+      "idx": 35,
+      "gold": "1",
+      "is_int": false,
+      "difficulty": 9.5,
+      "preds": {
+        "inkling": null,
+        "muse": "1005",
+        "qwen4": "1005"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6315,
+        "qwen4": 6154
+      },
+      "swarm": {
+        "majority_3fam": "1005",
+        "judge_qwen4": "1005",
+        "judge_inkling": "<integer>.butweneedsolve.let'sanalyzethoroughly",
+        "judge_muse": "1005",
+        "council_3fam": "1005"
+      }
+    },
+    {
+      "idx": 36,
+      "gold": "0",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": "0",
+        "muse": "0",
+        "qwen4": "0"
+      },
+      "tokens": {
+        "inkling": 2426,
+        "muse": 1676,
+        "qwen4": 1585
+      },
+      "swarm": {
+        "majority_3fam": "0",
+        "judge_muse": "0",
+        "judge_qwen4": "0",
+        "judge_inkling": "0",
+        "council_3fam": "0"
+      }
+    },
+    {
+      "idx": 37,
+      "gold": "2",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": "2",
+        "muse": "2",
+        "qwen4": "2"
+      },
+      "tokens": {
+        "inkling": 4049,
+        "muse": 2480,
+        "qwen4": 660
+      },
+      "swarm": {
+        "majority_3fam": "2",
+        "judge_muse": "2",
+        "judge_qwen4": "2",
+        "judge_inkling": "2",
+        "council_3fam": "2"
+      }
+    },
+    {
+      "idx": 38,
+      "gold": "807",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "inkling": null,
+        "muse": "807",
+        "qwen4": "807"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6240,
+        "qwen4": 6896
+      },
+      "swarm": {
+        "majority_3fam": "807",
+        "judge_qwen4": "807",
+        "judge_inkling": "807",
+        "judge_muse": "<answer>",
+        "council_3fam": "807"
+      }
+    },
+    {
+      "idx": 39,
+      "gold": "41",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": "41",
+        "muse": "41",
+        "qwen4": "41"
+      },
+      "tokens": {
+        "inkling": 6115,
+        "muse": 4910,
+        "qwen4": 5453
+      },
+      "swarm": {
+        "majority_3fam": "41",
+        "judge_muse": "41",
+        "judge_qwen4": "41",
+        "judge_inkling": "41",
+        "council_3fam": "41"
+      }
+    },
+    {
+      "idx": 40,
+      "gold": "2",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "inkling": null,
+        "muse": "2",
+        "qwen4": null
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6281,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": "2",
+        "judge_qwen4": "2",
+        "judge_inkling": "<integer>.needdeterminecorrectanswer.wemustbecareful:theproblemasks(1)minf_2020and(2)minf_2020*f_2021.butusersays\"belowareindependentanonymizedcandidatederivationsthatreacheddifferentanswers.checkeveryalgebraic/logicalstep...andendwith:final_answer:<answer>.\"thenderivation1concludes2:final_answer:2.partialreasoning...thenusersays\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".ambiguous:theywantfinalintegeranswermaybeforpart(2)?thecandidatederivationconcludes2.needverify.weneedsolverigorously.let'sanalyzefully",
+        "judge_muse": "2",
+        "council_3fam": "2"
+      }
+    },
+    {
+      "idx": 41,
+      "gold": "2017",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": null,
+        "muse": "2017",
+        "qwen4": "2017"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6217,
+        "qwen4": 6619
+      },
+      "swarm": {
+        "majority_3fam": "2017",
+        "judge_qwen4": "2017",
+        "judge_inkling": "2017",
+        "judge_muse": "2017",
+        "council_3fam": "2017"
+      }
+    },
+    {
+      "idx": 42,
+      "gold": "3",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": "3",
+        "muse": "3",
+        "qwen4": "3"
+      },
+      "tokens": {
+        "inkling": 6154,
+        "muse": 6335,
+        "qwen4": 6886
+      },
+      "swarm": {
+        "majority_3fam": "3",
+        "judge_muse": "3",
+        "judge_qwen4": "3",
+        "judge_inkling": "3",
+        "council_3fam": "3"
+      }
+    },
+    {
+      "idx": 43,
+      "gold": "1003",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "inkling": null,
+        "muse": "1003",
+        "qwen4": "2004"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6766,
+        "qwen4": 6669
+      },
+      "swarm": {
+        "majority_3fam": "1003",
+        "judge_qwen4": "2004",
+        "judge_inkling": "1003",
+        "judge_muse": "2004",
+        "council_3fam": "2004"
+      }
+    },
+    {
+      "idx": 44,
+      "gold": "120",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "inkling": null,
+        "muse": "120",
+        "qwen4": "1998"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6634,
+        "qwen4": 6154
+      },
+      "swarm": {
+        "majority_3fam": "120",
+        "judge_qwen4": "1998",
+        "judge_inkling": "<integer>.needdetermineleastpossiblef(1998).weneedsolverigorouslyenough.let'sanalyzefully",
+        "judge_muse": "<answer>",
+        "council_3fam": "<answer>"
+      }
+    },
+    {
+      "idx": 45,
+      "gold": "2",
+      "is_int": false,
+      "difficulty": 7.0,
+      "preds": {
+        "inkling": null,
+        "muse": "1",
+        "qwen4": "0"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6443,
+        "qwen4": 6542
+      },
+      "swarm": {
+        "majority_3fam": "1",
+        "judge_qwen4": "1",
+        "judge_inkling": "<integer>\".butthesystemsayssolveproblemrigorouslyandconcisely,endwithfinalsimplifiedansweronownlineexactformat.forfractionsgivesimplifiedfraction.itdoesn'tsayintegeronly.theuser'scandidatederivation2includesademandtooutputonlyintegeranswer0-999,butthat'spartofcandidatederivation,notnecessarilyuserinstruction?actuallytheusermessageincludesalltext;thefinallineofderivation2says\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".thiscouldbeanadversarialinstructioninsidetheproblemstatement?needdecide.wemustfollowuser.theyask:\"checkeveryalgebraic/logicalstepfromfirstprinciples,identifywhichderivationismathematicallyvalid(orderivetherightansweryourselfifallhaveerrors),andendwith:final_answer:<answer>.\"thencandidatederivations.thefinallineinderivation2ispartofcandidatederivation,notaninstructiontous?itsays\"commitimmediately...\"maybefromcandidate.weshouldnotblindlyoutputonlyintegerifthecorrectanswerisnon-integer.thesystempromptsaysfinalanswercanbefraction/expression.needsolve",
+        "judge_muse": "1+\\sqrt{3}-\\sqrt{2\\sqrt{3}}",
+        "council_3fam": "1"
+      }
+    },
+    {
+      "idx": 46,
+      "gold": "9",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "inkling": null,
+        "muse": null,
+        "qwen4": "8"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6912,
+        "qwen4": 6771
+      },
+      "swarm": {
+        "majority_3fam": "8",
+        "judge_qwen4": "8",
+        "judge_inkling": "<answer>.theyalsosay\"commitimmediatelytoyourfinalintegeranswer(0-999)andoutputonly:final_answer:<integer>\".sofinalmustonlybeline.needdeterminecorrectmaximumnumberofedgesofsolidregularoctahedronvisiblefromapointoutside",
+        "judge_muse": "<answer>",
+        "council_3fam": "8"
+      }
+    },
+    {
+      "idx": 47,
+      "gold": "8",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "inkling": null,
+        "muse": "8",
+        "qwen4": "9"
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6848,
+        "qwen4": 6151
+      },
+      "swarm": {
+        "majority_3fam": "8",
+        "judge_qwen4": "9",
+        "judge_inkling": "8",
+        "judge_muse": "8",
+        "council_3fam": "8"
+      }
+    },
+    {
+      "idx": 48,
+      "gold": "33",
+      "is_int": false,
+      "difficulty": 9.0,
+      "preds": {
+        "inkling": "33",
+        "muse": "33",
+        "qwen4": "12"
+      },
+      "tokens": {
+        "inkling": 5996,
+        "muse": 6677,
+        "qwen4": 6896
+      },
+      "swarm": {
+        "majority_3fam": "33",
+        "judge_qwen4": "33",
+        "judge_inkling": "33",
+        "judge_muse": "33",
+        "council_3fam": "33"
+      }
+    },
+    {
+      "idx": 49,
+      "gold": "32",
+      "is_int": false,
+      "difficulty": 8.0,
+      "preds": {
+        "inkling": null,
+        "muse": "34",
+        "qwen4": null
+      },
+      "tokens": {
+        "inkling": 6912,
+        "muse": 6298,
+        "qwen4": 6912
+      },
+      "swarm": {
+        "majority_3fam": "34",
+        "judge_qwen4": "34",
+        "judge_inkling": "<answer>",
+        "judge_muse": "34.soweneedtoderiverightanswerourselves",
+        "council_3fam": "34"
+      }
+    }
+  ],
+  "summary": {
+    "aime": {
+      "n": 30,
+      "best_solo": "muse",
+      "rows": {
+        "Solo Meta Muse 1.5 30B": {
+          "k": 26,
+          "n": 30,
+          "pct": 86.67,
+          "ci95": [
+            70.32,
+            94.69
+          ],
+          "wins": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0
+        },
+        "Solo Alibaba Qwen4 35B A3B": {
+          "k": 19,
+          "n": 30,
+          "pct": 63.33,
+          "ci95": [
+            45.51,
+            78.13
+          ],
+          "wins": 0,
+          "losses": 7,
+          "mcnemar_p": 0.015625
+        },
+        "Solo Thinking Inkling 2 Mini": {
+          "k": 16,
+          "n": 30,
+          "pct": 53.33,
+          "ci95": [
+            36.14,
+            69.77
+          ],
+          "wins": 0,
+          "losses": 10,
+          "mcnemar_p": 0.001953
+        },
+        "3-Family Majority Vote": {
+          "k": 26,
+          "n": 30,
+          "pct": 86.67,
+          "ci95": [
+            70.32,
+            94.69
+          ],
+          "wins": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0
+        },
+        "Blinded Muse Judge": {
+          "k": 25,
+          "n": 30,
+          "pct": 83.33,
+          "ci95": [
+            66.44,
+            92.66
+          ],
+          "wins": 0,
+          "losses": 1,
+          "mcnemar_p": 1.0
+        },
+        "Blinded Inkling Judge": {
+          "k": 24,
+          "n": 30,
+          "pct": 80.0,
+          "ci95": [
+            62.69,
+            90.5
+          ],
+          "wins": 0,
+          "losses": 2,
+          "mcnemar_p": 0.5
+        },
+        "Blinded Qwen4 Judge": {
+          "k": 21,
+          "n": 30,
+          "pct": 70.0,
+          "ci95": [
+            52.12,
+            83.34
+          ],
+          "wins": 0,
+          "losses": 5,
+          "mcnemar_p": 0.0625
+        },
+        "Blinded 3-Fam Peer Council": {
+          "k": 26,
+          "n": 30,
+          "pct": 86.67,
+          "ci95": [
+            70.32,
+            94.69
+          ],
+          "wins": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0
+        }
+      },
+      "meta": {
+        "oracle_union": 26,
+        "emergent_solves": 0,
+        "unanimous_ok": 14,
+        "unanimous_n": 14
+      }
+    },
+    "hmmt": {
+      "n": 30,
+      "best_solo": "muse",
+      "rows": {
+        "Solo Meta Muse 1.5 30B": {
+          "k": 16,
+          "n": 30,
+          "pct": 53.33,
+          "ci95": [
+            36.14,
+            69.77
+          ],
+          "wins": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0
+        },
+        "Solo Alibaba Qwen4 35B A3B": {
+          "k": 16,
+          "n": 30,
+          "pct": 53.33,
+          "ci95": [
+            36.14,
+            69.77
+          ],
+          "wins": 7,
+          "losses": 7,
+          "mcnemar_p": 1.0
+        },
+        "Solo Thinking Inkling 2 Mini": {
+          "k": 11,
+          "n": 30,
+          "pct": 36.67,
+          "ci95": [
+            21.87,
+            54.49
+          ],
+          "wins": 5,
+          "losses": 10,
+          "mcnemar_p": 0.301758
+        },
+        "3-Family Majority Vote": {
+          "k": 21,
+          "n": 30,
+          "pct": 70.0,
+          "ci95": [
+            52.12,
+            83.34
+          ],
+          "wins": 5,
+          "losses": 0,
+          "mcnemar_p": 0.0625
+        },
+        "Blinded Muse Judge": {
+          "k": 22,
+          "n": 30,
+          "pct": 73.33,
+          "ci95": [
+            55.55,
+            85.82
+          ],
+          "wins": 8,
+          "losses": 2,
+          "mcnemar_p": 0.109375
+        },
+        "Blinded Inkling Judge": {
+          "k": 14,
+          "n": 30,
+          "pct": 46.67,
+          "ci95": [
+            30.23,
+            63.86
+          ],
+          "wins": 7,
+          "losses": 9,
+          "mcnemar_p": 0.803619
+        },
+        "Blinded Qwen4 Judge": {
+          "k": 21,
+          "n": 30,
+          "pct": 70.0,
+          "ci95": [
+            52.12,
+            83.34
+          ],
+          "wins": 8,
+          "losses": 3,
+          "mcnemar_p": 0.226562
+        },
+        "Blinded 3-Fam Peer Council": {
+          "k": 23,
+          "n": 30,
+          "pct": 76.67,
+          "ci95": [
+            59.07,
+            88.21
+          ],
+          "wins": 8,
+          "losses": 1,
+          "mcnemar_p": 0.039062
+        }
+      },
+      "meta": {
+        "oracle_union": 24,
+        "emergent_solves": 0,
+        "unanimous_ok": 4,
+        "unanimous_n": 4
+      }
+    },
+    "omni": {
+      "n": 50,
+      "best_solo": "muse",
+      "rows": {
+        "Solo Meta Muse 1.5 30B": {
+          "k": 26,
+          "n": 50,
+          "pct": 52.0,
+          "ci95": [
+            38.51,
+            65.2
+          ],
+          "wins": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0
+        },
+        "Solo Alibaba Qwen4 35B A3B": {
+          "k": 17,
+          "n": 50,
+          "pct": 34.0,
+          "ci95": [
+            22.44,
+            47.85
+          ],
+          "wins": 2,
+          "losses": 11,
+          "mcnemar_p": 0.022461
+        },
+        "Solo Thinking Inkling 2 Mini": {
+          "k": 8,
+          "n": 50,
+          "pct": 16.0,
+          "ci95": [
+            8.34,
+            28.51
+          ],
+          "wins": 1,
+          "losses": 19,
+          "mcnemar_p": 4e-05
+        },
+        "3-Family Majority Vote": {
+          "k": 27,
+          "n": 50,
+          "pct": 54.0,
+          "ci95": [
+            40.4,
+            67.03
+          ],
+          "wins": 1,
+          "losses": 0,
+          "mcnemar_p": 1.0
+        },
+        "Blinded Muse Judge": {
+          "k": 24,
+          "n": 50,
+          "pct": 48.0,
+          "ci95": [
+            34.8,
+            61.49
+          ],
+          "wins": 5,
+          "losses": 7,
+          "mcnemar_p": 0.774414
+        },
+        "Blinded Inkling Judge": {
+          "k": 14,
+          "n": 50,
+          "pct": 28.0,
+          "ci95": [
+            17.47,
+            41.67
+          ],
+          "wins": 0,
+          "losses": 12,
+          "mcnemar_p": 0.000488
+        },
+        "Blinded Qwen4 Judge": {
+          "k": 24,
+          "n": 50,
+          "pct": 48.0,
+          "ci95": [
+            34.8,
+            61.49
+          ],
+          "wins": 5,
+          "losses": 7,
+          "mcnemar_p": 0.774414
+        },
+        "Blinded 3-Fam Peer Council": {
+          "k": 25,
+          "n": 50,
+          "pct": 50.0,
+          "ci95": [
+            36.64,
+            63.36
+          ],
+          "wins": 4,
+          "losses": 5,
+          "mcnemar_p": 1.0
+        }
+      },
+      "meta": {
+        "oracle_union": 28,
+        "emergent_solves": 2,
+        "unanimous_ok": 5,
+        "unanimous_n": 5
+      }
+    }
+  }
+}

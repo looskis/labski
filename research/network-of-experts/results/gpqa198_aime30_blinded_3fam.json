@@ -1,0 +1,6762 @@
+{
+  "summary": {
+    "gpqa": {
+      "Solo Google Gemma 4 26B-A4B": {
+        "k": 125,
+        "n": 198,
+        "pct": 63.13,
+        "ci95": [
+          56.22,
+          69.54
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 13,
+          "losses": 51,
+          "mcnemar_p": 2e-06
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 13,
+            "losses": 51,
+            "mcnemar_p": 2e-06
+          },
+          "qwen4": {
+            "wins": 9,
+            "losses": 47,
+            "mcnemar_p": 0.0
+          },
+          "gemma4": {
+            "wins": 0,
+            "losses": 0,
+            "mcnemar_p": 1.0
+          }
+        }
+      },
+      "Solo Meta Muse Glimmer 1.5 30B": {
+        "k": 163,
+        "n": 198,
+        "pct": 82.32,
+        "ci95": [
+          76.41,
+          87.01
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 0,
+            "losses": 0,
+            "mcnemar_p": 1.0
+          },
+          "qwen4": {
+            "wins": 16,
+            "losses": 16,
+            "mcnemar_p": 1.0
+          },
+          "gemma4": {
+            "wins": 51,
+            "losses": 13,
+            "mcnemar_p": 2e-06
+          }
+        }
+      },
+      "Solo Alibaba Qwen4 35B A3B": {
+        "k": 163,
+        "n": 198,
+        "pct": 82.32,
+        "ci95": [
+          76.41,
+          87.01
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 16,
+          "losses": 16,
+          "mcnemar_p": 1.0
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 16,
+            "losses": 16,
+            "mcnemar_p": 1.0
+          },
+          "qwen4": {
+            "wins": 0,
+            "losses": 0,
+            "mcnemar_p": 1.0
+          },
+          "gemma4": {
+            "wins": 47,
+            "losses": 9,
+            "mcnemar_p": 0.0
+          }
+        }
+      },
+      "3-Family Majority Vote (Zero Judge)": {
+        "k": 169,
+        "n": 198,
+        "pct": 85.35,
+        "ci95": [
+          79.76,
+          89.6
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 12,
+          "losses": 6,
+          "mcnemar_p": 0.237885
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 12,
+            "losses": 6,
+            "mcnemar_p": 0.237885
+          },
+          "qwen4": {
+            "wins": 10,
+            "losses": 4,
+            "mcnemar_p": 0.179565
+          },
+          "gemma4": {
+            "wins": 47,
+            "losses": 3,
+            "mcnemar_p": 0.0
+          }
+        }
+      },
+      "Blinded Cross-Family (Gemma 4 Judge)": {
+        "k": 159,
+        "n": 198,
+        "pct": 80.3,
+        "ci95": [
+          74.21,
+          85.24
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 14,
+          "losses": 18,
+          "mcnemar_p": 0.596615
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 14,
+            "losses": 18,
+            "mcnemar_p": 0.596615
+          },
+          "qwen4": {
+            "wins": 8,
+            "losses": 12,
+            "mcnemar_p": 0.503445
+          },
+          "gemma4": {
+            "wins": 39,
+            "losses": 5,
+            "mcnemar_p": 0.0
+          }
+        }
+      },
+      "Blinded Cross-Family (Qwen4 Judge)": {
+        "k": 170,
+        "n": 198,
+        "pct": 85.86,
+        "ci95": [
+          80.32,
+          90.03
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 17,
+          "losses": 10,
+          "mcnemar_p": 0.247789
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 17,
+            "losses": 10,
+            "mcnemar_p": 0.247789
+          },
+          "qwen4": {
+            "wins": 9,
+            "losses": 2,
+            "mcnemar_p": 0.06543
+          },
+          "gemma4": {
+            "wins": 50,
+            "losses": 5,
+            "mcnemar_p": 0.0
+          }
+        }
+      },
+      "Blinded Cross-Family (Muse Judge)": {
+        "k": 174,
+        "n": 198,
+        "pct": 87.88,
+        "ci95": [
+          82.6,
+          91.72
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 14,
+          "losses": 3,
+          "mcnemar_p": 0.012726
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 14,
+            "losses": 3,
+            "mcnemar_p": 0.012726
+          },
+          "qwen4": {
+            "wins": 16,
+            "losses": 5,
+            "mcnemar_p": 0.026604
+          },
+          "gemma4": {
+            "wins": 55,
+            "losses": 6,
+            "mcnemar_p": 0.0
+          }
+        }
+      },
+      "Blinded 2-Judge Council (M+Q+Maj)": {
+        "k": 173,
+        "n": 198,
+        "pct": 87.37,
+        "ci95": [
+          82.03,
+          91.3
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 15,
+          "losses": 5,
+          "mcnemar_p": 0.041389
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 15,
+            "losses": 5,
+            "mcnemar_p": 0.041389
+          },
+          "qwen4": {
+            "wins": 12,
+            "losses": 2,
+            "mcnemar_p": 0.012939
+          },
+          "gemma4": {
+            "wins": 52,
+            "losses": 4,
+            "mcnemar_p": 0.0
+          }
+        }
+      },
+      "Blinded 3-Family Symmetric Council": {
+        "k": 172,
+        "n": 198,
+        "pct": 86.87,
+        "ci95": [
+          81.45,
+          90.88
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 16,
+          "losses": 7,
+          "mcnemar_p": 0.09314
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 16,
+            "losses": 7,
+            "mcnemar_p": 0.09314
+          },
+          "qwen4": {
+            "wins": 11,
+            "losses": 2,
+            "mcnemar_p": 0.022461
+          },
+          "gemma4": {
+            "wins": 52,
+            "losses": 5,
+            "mcnemar_p": 0.0
+          }
+        }
+      },
+      "M==Q Fast-Path + Blinded 2-Judge Council": {
+        "k": 173,
+        "n": 198,
+        "pct": 87.37,
+        "ci95": [
+          82.03,
+          91.3
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 15,
+          "losses": 5,
+          "mcnemar_p": 0.041389
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 15,
+            "losses": 5,
+            "mcnemar_p": 0.041389
+          },
+          "qwen4": {
+            "wins": 12,
+            "losses": 2,
+            "mcnemar_p": 0.012939
+          },
+          "gemma4": {
+            "wins": 52,
+            "losses": 4,
+            "mcnemar_p": 0.0
+          }
+        }
+      },
+      "M==Q Fast-Path + Blinded 3-Judge Council": {
+        "k": 173,
+        "n": 198,
+        "pct": 87.37,
+        "ci95": [
+          82.03,
+          91.3
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 16,
+          "losses": 6,
+          "mcnemar_p": 0.052479
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 16,
+            "losses": 6,
+            "mcnemar_p": 0.052479
+          },
+          "qwen4": {
+            "wins": 11,
+            "losses": 1,
+            "mcnemar_p": 0.006348
+          },
+          "gemma4": {
+            "wins": 53,
+            "losses": 5,
+            "mcnemar_p": 0.0
+          }
+        }
+      },
+      "meta": {
+        "oracle_union_3fam": 182,
+        "unanimous_ok": 106,
+        "unanimous_n": 112,
+        "emergent_solves_sym": 1,
+        "emergent_solves_mq": 1
+      }
+    },
+    "aime": {
+      "Solo Google Gemma 4 26B-A4B": {
+        "k": 7,
+        "n": 30,
+        "pct": 23.33,
+        "ci95": [
+          11.79,
+          40.93
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 0,
+          "losses": 19,
+          "mcnemar_p": 4e-06
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 0,
+            "losses": 19,
+            "mcnemar_p": 4e-06
+          },
+          "qwen4": {
+            "wins": 1,
+            "losses": 13,
+            "mcnemar_p": 0.001831
+          },
+          "gemma4": {
+            "wins": 0,
+            "losses": 0,
+            "mcnemar_p": 1.0
+          }
+        }
+      },
+      "Solo Meta Muse Glimmer 1.5 30B": {
+        "k": 26,
+        "n": 30,
+        "pct": 86.67,
+        "ci95": [
+          70.32,
+          94.69
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 0,
+            "losses": 0,
+            "mcnemar_p": 1.0
+          },
+          "qwen4": {
+            "wins": 7,
+            "losses": 0,
+            "mcnemar_p": 0.015625
+          },
+          "gemma4": {
+            "wins": 19,
+            "losses": 0,
+            "mcnemar_p": 4e-06
+          }
+        }
+      },
+      "Solo Alibaba Qwen4 35B A3B": {
+        "k": 19,
+        "n": 30,
+        "pct": 63.33,
+        "ci95": [
+          45.51,
+          78.13
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 0,
+          "losses": 7,
+          "mcnemar_p": 0.015625
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 0,
+            "losses": 7,
+            "mcnemar_p": 0.015625
+          },
+          "qwen4": {
+            "wins": 0,
+            "losses": 0,
+            "mcnemar_p": 1.0
+          },
+          "gemma4": {
+            "wins": 13,
+            "losses": 1,
+            "mcnemar_p": 0.001831
+          }
+        }
+      },
+      "3-Family Majority Vote (Zero Judge)": {
+        "k": 26,
+        "n": 30,
+        "pct": 86.67,
+        "ci95": [
+          70.32,
+          94.69
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 0,
+            "losses": 0,
+            "mcnemar_p": 1.0
+          },
+          "qwen4": {
+            "wins": 7,
+            "losses": 0,
+            "mcnemar_p": 0.015625
+          },
+          "gemma4": {
+            "wins": 19,
+            "losses": 0,
+            "mcnemar_p": 4e-06
+          }
+        }
+      },
+      "Blinded Cross-Family (Gemma 4 Judge)": {
+        "k": 9,
+        "n": 30,
+        "pct": 30.0,
+        "ci95": [
+          16.66,
+          47.88
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 1,
+          "losses": 18,
+          "mcnemar_p": 7.6e-05
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 1,
+            "losses": 18,
+            "mcnemar_p": 7.6e-05
+          },
+          "qwen4": {
+            "wins": 2,
+            "losses": 12,
+            "mcnemar_p": 0.012939
+          },
+          "gemma4": {
+            "wins": 2,
+            "losses": 0,
+            "mcnemar_p": 0.5
+          }
+        }
+      },
+      "Blinded Cross-Family (Qwen4 Judge)": {
+        "k": 21,
+        "n": 30,
+        "pct": 70.0,
+        "ci95": [
+          52.12,
+          83.34
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 0,
+          "losses": 5,
+          "mcnemar_p": 0.0625
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 0,
+            "losses": 5,
+            "mcnemar_p": 0.0625
+          },
+          "qwen4": {
+            "wins": 4,
+            "losses": 2,
+            "mcnemar_p": 0.6875
+          },
+          "gemma4": {
+            "wins": 14,
+            "losses": 0,
+            "mcnemar_p": 0.000122
+          }
+        }
+      },
+      "Blinded Cross-Family (Muse Judge)": {
+        "k": 24,
+        "n": 30,
+        "pct": 80.0,
+        "ci95": [
+          62.69,
+          90.5
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 0,
+          "losses": 2,
+          "mcnemar_p": 0.5
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 0,
+            "losses": 2,
+            "mcnemar_p": 0.5
+          },
+          "qwen4": {
+            "wins": 5,
+            "losses": 0,
+            "mcnemar_p": 0.0625
+          },
+          "gemma4": {
+            "wins": 17,
+            "losses": 0,
+            "mcnemar_p": 1.5e-05
+          }
+        }
+      },
+      "Blinded 2-Judge Council (M+Q+Maj)": {
+        "k": 25,
+        "n": 30,
+        "pct": 83.33,
+        "ci95": [
+          66.44,
+          92.66
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 0,
+          "losses": 1,
+          "mcnemar_p": 1.0
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 0,
+            "losses": 1,
+            "mcnemar_p": 1.0
+          },
+          "qwen4": {
+            "wins": 6,
+            "losses": 0,
+            "mcnemar_p": 0.03125
+          },
+          "gemma4": {
+            "wins": 18,
+            "losses": 0,
+            "mcnemar_p": 8e-06
+          }
+        }
+      },
+      "Blinded 3-Family Symmetric Council": {
+        "k": 25,
+        "n": 30,
+        "pct": 83.33,
+        "ci95": [
+          66.44,
+          92.66
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 0,
+          "losses": 1,
+          "mcnemar_p": 1.0
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 0,
+            "losses": 1,
+            "mcnemar_p": 1.0
+          },
+          "qwen4": {
+            "wins": 6,
+            "losses": 0,
+            "mcnemar_p": 0.03125
+          },
+          "gemma4": {
+            "wins": 18,
+            "losses": 0,
+            "mcnemar_p": 8e-06
+          }
+        }
+      },
+      "M==Q Fast-Path + Blinded 2-Judge Council": {
+        "k": 25,
+        "n": 30,
+        "pct": 83.33,
+        "ci95": [
+          66.44,
+          92.66
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 0,
+          "losses": 1,
+          "mcnemar_p": 1.0
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 0,
+            "losses": 1,
+            "mcnemar_p": 1.0
+          },
+          "qwen4": {
+            "wins": 6,
+            "losses": 0,
+            "mcnemar_p": 0.03125
+          },
+          "gemma4": {
+            "wins": 18,
+            "losses": 0,
+            "mcnemar_p": 8e-06
+          }
+        }
+      },
+      "M==Q Fast-Path + Blinded 3-Judge Council": {
+        "k": 25,
+        "n": 30,
+        "pct": 83.33,
+        "ci95": [
+          66.44,
+          92.66
+        ],
+        "vs_best_solo": {
+          "ref": "muse",
+          "wins": 0,
+          "losses": 1,
+          "mcnemar_p": 1.0
+        },
+        "vs_all_solo": {
+          "muse": {
+            "wins": 0,
+            "losses": 1,
+            "mcnemar_p": 1.0
+          },
+          "qwen4": {
+            "wins": 6,
+            "losses": 0,
+            "mcnemar_p": 0.03125
+          },
+          "gemma4": {
+            "wins": 18,
+            "losses": 0,
+            "mcnemar_p": 8e-06
+          }
+        }
+      },
+      "meta": {
+        "oracle_union_3fam": 26,
+        "unanimous_ok": 6,
+        "unanimous_n": 6,
+        "emergent_solves_sym": 0,
+        "emergent_solves_mq": 0
+      }
+    }
+  },
+  "items": {
+    "gpqa": [
+      {
+        "idx": 0,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1030,
+          "qwen4": 517,
+          "gemma4": 5503
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 1,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 2032,
+          "qwen4": 2591,
+          "gemma4": 5771
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 2,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1930,
+          "qwen4": 1295,
+          "gemma4": 5763
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 3,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 3775,
+          "qwen4": 1178,
+          "gemma4": 5871
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 4,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 2808,
+          "qwen4": 1168,
+          "gemma4": 5867
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 5,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 2497,
+          "qwen4": 1065,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 6,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 4030,
+          "qwen4": 5676,
+          "gemma4": 5880
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 7,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 3814,
+          "qwen4": 3898,
+          "gemma4": 5724
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 8,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1554,
+          "qwen4": 643,
+          "gemma4": 5780
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 9,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5584,
+          "qwen4": 5528,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 10,
+        "gold": "B",
+        "preds": {
+          "muse": "D",
+          "qwen4": "B",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5540,
+          "qwen4": 2757,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 11,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 1536,
+          "qwen4": 398,
+          "gemma4": 5594
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 12,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 5218,
+          "qwen4": 1713,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 13,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 909,
+          "qwen4": 398,
+          "gemma4": 5630
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 14,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "B",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 4679,
+          "qwen4": 1178,
+          "gemma4": 5532
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 15,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 3173,
+          "qwen4": 1219,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 16,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 1206,
+          "qwen4": 721,
+          "gemma4": 3450
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 17,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1562,
+          "qwen4": 631,
+          "gemma4": 5761
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 18,
+        "gold": "D",
+        "preds": {
+          "muse": null,
+          "qwen4": "A",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5633,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 19,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 1474,
+          "qwen4": 880,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 20,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5328,
+          "qwen4": 5547,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 21,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 3423,
+          "qwen4": 2602,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 22,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 3004,
+          "qwen4": 1379,
+          "gemma4": 5761
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 23,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 1627,
+          "qwen4": 440,
+          "gemma4": 5605
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 24,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "C",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 2390,
+          "qwen4": 986,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 25,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5200,
+          "qwen4": 1122,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 26,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5421,
+          "qwen4": 738,
+          "gemma4": 5828
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 27,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 977,
+          "qwen4": 403,
+          "gemma4": 5622
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 28,
+        "gold": "C",
+        "preds": {
+          "muse": null,
+          "qwen4": "D",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5545,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 29,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 2011,
+          "qwen4": 784,
+          "gemma4": 5507
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 30,
+        "gold": "B",
+        "preds": {
+          "muse": "C",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5341,
+          "qwen4": 5685,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 31,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "B",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 5601,
+          "qwen4": 5491,
+          "gemma4": 5586
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 32,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 2673,
+          "qwen4": 608,
+          "gemma4": 5847
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 33,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 908,
+          "qwen4": 425,
+          "gemma4": 5501
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 34,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 3756,
+          "qwen4": 624,
+          "gemma4": 5760
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 35,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "D",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1663,
+          "qwen4": 636,
+          "gemma4": 5694
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 36,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 1620,
+          "qwen4": 1096,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 37,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 2503,
+          "qwen4": 700,
+          "gemma4": 5012
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 38,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "D",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5227,
+          "qwen4": 630,
+          "gemma4": 5847
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 39,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 1780,
+          "qwen4": 527,
+          "gemma4": 5770
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 40,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5169,
+          "qwen4": 1186,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 41,
+        "gold": "D",
+        "preds": {
+          "muse": null,
+          "qwen4": "D",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5521,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 42,
+        "gold": "A",
+        "preds": {
+          "muse": "C",
+          "qwen4": "A",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5241,
+          "qwen4": 1073,
+          "gemma4": 5601
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 43,
+        "gold": "B",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 1655,
+          "qwen4": 1149,
+          "gemma4": 5506
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 44,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 2063,
+          "qwen4": 643,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 45,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 1419,
+          "qwen4": 654,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 46,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5200,
+          "qwen4": 2193,
+          "gemma4": 5733
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 47,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 5233,
+          "qwen4": 375,
+          "gemma4": 5847
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 48,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1573,
+          "qwen4": 389,
+          "gemma4": 3035
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 49,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 2371,
+          "qwen4": 913,
+          "gemma4": 5470
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 50,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 3535,
+          "qwen4": 1545,
+          "gemma4": 5854
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 51,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1645,
+          "qwen4": 714,
+          "gemma4": 5759
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 52,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 3130,
+          "qwen4": 911,
+          "gemma4": 5784
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 53,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5329,
+          "qwen4": 563,
+          "gemma4": 5868
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 54,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1539,
+          "qwen4": 621,
+          "gemma4": 5844
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 55,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5269,
+          "qwen4": 870,
+          "gemma4": 5861
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 56,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 931,
+          "qwen4": 512,
+          "gemma4": 3418
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 57,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 982,
+          "qwen4": 451,
+          "gemma4": 5440
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 58,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 3310,
+          "qwen4": 3110,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 59,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5286,
+          "qwen4": 5546,
+          "gemma4": 5538
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 60,
+        "gold": "B",
+        "preds": {
+          "muse": "C",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5208,
+          "qwen4": 1576,
+          "gemma4": 5666
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 61,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 993,
+          "qwen4": 710,
+          "gemma4": 5472
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 62,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 3201,
+          "qwen4": 594,
+          "gemma4": 5536
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 63,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5246,
+          "qwen4": 5526,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 64,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5199,
+          "qwen4": 992,
+          "gemma4": 5497
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 65,
+        "gold": "A",
+        "preds": {
+          "muse": "D",
+          "qwen4": "A",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5613,
+          "qwen4": 5703,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 66,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1065,
+          "qwen4": 541,
+          "gemma4": 5430
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 67,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "C",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 1563,
+          "qwen4": 1773,
+          "gemma4": 5788
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 68,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1709,
+          "qwen4": 225,
+          "gemma4": 5650
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 69,
+        "gold": "C",
+        "preds": {
+          "muse": "B",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5474,
+          "qwen4": 5497,
+          "gemma4": 5697
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 70,
+        "gold": "B",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1826,
+          "qwen4": 477,
+          "gemma4": 5439
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 71,
+        "gold": "B",
+        "preds": {
+          "muse": null,
+          "qwen4": "A",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5748,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 72,
+        "gold": "B",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5228,
+          "qwen4": 2337,
+          "gemma4": 5537
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 73,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 857,
+          "qwen4": 281,
+          "gemma4": 5441
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 74,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 3205,
+          "qwen4": 840,
+          "gemma4": 5716
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 75,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 3768,
+          "qwen4": 592,
+          "gemma4": 5747
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 76,
+        "gold": "A",
+        "preds": {
+          "muse": null,
+          "qwen4": "A",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5581,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 77,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "B",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5593,
+          "qwen4": 5569,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 78,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5361,
+          "qwen4": 5504,
+          "gemma4": 5695
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 79,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 3218,
+          "qwen4": 859,
+          "gemma4": 5753
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 80,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 3663,
+          "qwen4": 544,
+          "gemma4": 5765
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 81,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 4695,
+          "qwen4": 1399,
+          "gemma4": 5808
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 82,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5491,
+          "qwen4": 1676,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 83,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 3871,
+          "qwen4": 1700,
+          "gemma4": 5854
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 84,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 3714,
+          "qwen4": 1023,
+          "gemma4": 5814
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 85,
+        "gold": "D",
+        "preds": {
+          "muse": "C",
+          "qwen4": "D",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5778,
+          "qwen4": 5481,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 86,
+        "gold": "D",
+        "preds": {
+          "muse": "C",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 4676,
+          "qwen4": 1285,
+          "gemma4": 5808
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 87,
+        "gold": "C",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5266,
+          "qwen4": 1472,
+          "gemma4": 5698
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 88,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5475,
+          "qwen4": 5493,
+          "gemma4": 5829
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 89,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5233,
+          "qwen4": 5565,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 90,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 3245,
+          "qwen4": 1578,
+          "gemma4": 5802
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 91,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 2510,
+          "qwen4": 2806,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 92,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 948,
+          "qwen4": 150,
+          "gemma4": 5451
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 93,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5545,
+          "qwen4": 1246,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 94,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5240,
+          "qwen4": 1368,
+          "gemma4": 5754
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 95,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1546,
+          "qwen4": 663,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 96,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5241,
+          "qwen4": 4518,
+          "gemma4": 5756
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 97,
+        "gold": "A",
+        "preds": {
+          "muse": null,
+          "qwen4": "C",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5685,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 98,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 4580,
+          "qwen4": 5561,
+          "gemma4": 5797
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 99,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 2826,
+          "qwen4": 406,
+          "gemma4": 5537
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 100,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 3943,
+          "qwen4": 1430,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 101,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "C",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5340,
+          "qwen4": 5507,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 102,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5551,
+          "qwen4": 5471,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 103,
+        "gold": "D",
+        "preds": {
+          "muse": null,
+          "qwen4": "B",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5542,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 104,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5328,
+          "qwen4": 5603,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 105,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 3491,
+          "qwen4": 648,
+          "gemma4": 5725
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 106,
+        "gold": "C",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5507,
+          "qwen4": 5483,
+          "gemma4": 5626
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 107,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5030,
+          "qwen4": 5450,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 108,
+        "gold": "B",
+        "preds": {
+          "muse": null,
+          "qwen4": "D",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5442,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 109,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5156,
+          "qwen4": 5491,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 110,
+        "gold": "D",
+        "preds": {
+          "muse": "A",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 5464,
+          "qwen4": 5546,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 111,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5197,
+          "qwen4": 5659,
+          "gemma4": 5664
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 112,
+        "gold": "C",
+        "preds": {
+          "muse": null,
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5558,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 113,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 3816,
+          "qwen4": 5544,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 114,
+        "gold": "C",
+        "preds": {
+          "muse": "D",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5508,
+          "qwen4": 943,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 115,
+        "gold": "D",
+        "preds": {
+          "muse": "B",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1918,
+          "qwen4": 1469,
+          "gemma4": 5512
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 116,
+        "gold": "A",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 4017,
+          "qwen4": 5516,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 117,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 3483,
+          "qwen4": 580,
+          "gemma4": 5616
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 118,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5504,
+          "qwen4": 1419,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 119,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 3156,
+          "qwen4": 543,
+          "gemma4": 5427
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 120,
+        "gold": "D",
+        "preds": {
+          "muse": null,
+          "qwen4": "A",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5555,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 121,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 1508,
+          "qwen4": 477,
+          "gemma4": 5583
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 122,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5246,
+          "qwen4": 731,
+          "gemma4": 5543
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 123,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "A",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 5533,
+          "qwen4": 5521,
+          "gemma4": 5854
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 124,
+        "gold": "B",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5876,
+          "qwen4": 5582,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 125,
+        "gold": "A",
+        "preds": {
+          "muse": null,
+          "qwen4": "B",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 3816,
+          "gemma4": 5858
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 126,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5340,
+          "qwen4": 726,
+          "gemma4": 5686
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 127,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5187,
+          "qwen4": 2382,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 128,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 3970,
+          "qwen4": 3936,
+          "gemma4": 5772
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 129,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5436,
+          "qwen4": 5558,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 130,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 5390,
+          "qwen4": 1922,
+          "gemma4": 5677
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 131,
+        "gold": "C",
+        "preds": {
+          "muse": null,
+          "qwen4": "A",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5642,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 132,
+        "gold": "B",
+        "preds": {
+          "muse": "D",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5230,
+          "qwen4": 1262,
+          "gemma4": 5806
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 133,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 2971,
+          "qwen4": 5553,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 134,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 2185,
+          "qwen4": 1046,
+          "gemma4": 5863
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 135,
+        "gold": "C",
+        "preds": {
+          "muse": "A",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5490,
+          "qwen4": 5506,
+          "gemma4": 5820
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 136,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 3307,
+          "qwen4": 3625,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 137,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5181,
+          "qwen4": 4578,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 138,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1072,
+          "qwen4": 506,
+          "gemma4": 5636
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 139,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 2892,
+          "qwen4": 2914,
+          "gemma4": 5857
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 140,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5433,
+          "qwen4": 3932,
+          "gemma4": 5823
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 141,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 3028,
+          "qwen4": 4923,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 142,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "D",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5171,
+          "qwen4": 5631,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 143,
+        "gold": "B",
+        "preds": {
+          "muse": null,
+          "qwen4": "D",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5888,
+          "qwen4": 5459,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": false,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 144,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 3172,
+          "qwen4": 544,
+          "gemma4": 5624
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 145,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 3882,
+          "qwen4": 955,
+          "gemma4": 5709
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 146,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1705,
+          "qwen4": 937,
+          "gemma4": 5482
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 147,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 828,
+          "qwen4": 523,
+          "gemma4": 5710
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 148,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 1708,
+          "qwen4": 953,
+          "gemma4": 5849
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 149,
+        "gold": "A",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 1899,
+          "qwen4": 647,
+          "gemma4": 5795
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 150,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1852,
+          "qwen4": 511,
+          "gemma4": 5708
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 151,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1303,
+          "qwen4": 342,
+          "gemma4": 5607
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 152,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 1041,
+          "qwen4": 466,
+          "gemma4": 5780
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 153,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 1480,
+          "qwen4": 236,
+          "gemma4": 4512
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 154,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 2090,
+          "qwen4": 1773,
+          "gemma4": 5827
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 155,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 2177,
+          "qwen4": 556,
+          "gemma4": 5769
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 156,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 2889,
+          "qwen4": 648,
+          "gemma4": 5848
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 157,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1097,
+          "qwen4": 532,
+          "gemma4": 5627
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 158,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 3275,
+          "qwen4": 701,
+          "gemma4": 5572
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 159,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1181,
+          "qwen4": 591,
+          "gemma4": 5746
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 160,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 2669,
+          "qwen4": 853,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 161,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 3391,
+          "qwen4": 1293,
+          "gemma4": 5871
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 162,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5182,
+          "qwen4": 2971,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "D",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "D",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 163,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 2566,
+          "qwen4": 868,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 164,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 894,
+          "qwen4": 395,
+          "gemma4": 5805
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 165,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 1249,
+          "qwen4": 470,
+          "gemma4": 5819
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 166,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1033,
+          "qwen4": 443,
+          "gemma4": 5830
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 167,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1575,
+          "qwen4": 617,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 168,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1090,
+          "qwen4": 593,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 169,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 2116,
+          "qwen4": 461,
+          "gemma4": 5499
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 170,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1383,
+          "qwen4": 584,
+          "gemma4": 5689
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 171,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 2278,
+          "qwen4": 910,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 172,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 2860,
+          "qwen4": 3213,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 173,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 3281,
+          "qwen4": 3113,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 174,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5389,
+          "qwen4": 1021,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 175,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 1660,
+          "qwen4": 732,
+          "gemma4": 5809
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 176,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 1651,
+          "qwen4": 905,
+          "gemma4": 5677
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 177,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 1474,
+          "qwen4": 592,
+          "gemma4": 5802
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 178,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 5882,
+          "qwen4": 1598,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "D",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 179,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 1378,
+          "qwen4": 1099,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 180,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 935,
+          "qwen4": 430,
+          "gemma4": 5667
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 181,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 474,
+          "qwen4": 254,
+          "gemma4": 2532
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 182,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 1275,
+          "qwen4": 878,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 183,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 1185,
+          "qwen4": 581,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "A",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "A",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "A",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 184,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 5191,
+          "qwen4": 3536,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 185,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "B"
+        },
+        "tokens": {
+          "muse": 5262,
+          "qwen4": 5559,
+          "gemma4": 5577
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_muse_3fam": "B",
+          "judge_qwen4_3fam": "B",
+          "judge_gemma4_3fam": "B",
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 186,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 1017,
+          "qwen4": 720,
+          "gemma4": 5778
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 187,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 1263,
+          "qwen4": 583,
+          "gemma4": 5752
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 188,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": null
+        },
+        "tokens": {
+          "muse": 2714,
+          "qwen4": 1016,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "C",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "C",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "C",
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 189,
+        "gold": "B",
+        "preds": {
+          "muse": "B",
+          "qwen4": "B",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 2064,
+          "qwen4": 1844,
+          "gemma4": 5888
+        },
+        "swarm": {
+          "majority_3fam": "B",
+          "mq_agree": true,
+          "judge_qwen4_3fam": "B",
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": "B",
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": "B",
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": "B",
+          "judge_council_3fam_sym": "B",
+          "mq_agree_or_judge_council": "B",
+          "mq_agree_or_sym_council": "B"
+        }
+      },
+      {
+        "idx": 190,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 744,
+          "qwen4": 429,
+          "gemma4": 5646
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 191,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1005,
+          "qwen4": 331,
+          "gemma4": 5603
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 192,
+        "gold": "A",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 3015,
+          "qwen4": 595,
+          "gemma4": 5771
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 193,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1119,
+          "qwen4": 584,
+          "gemma4": 5694
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 194,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 1571,
+          "qwen4": 767,
+          "gemma4": 5696
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      },
+      {
+        "idx": 195,
+        "gold": "D",
+        "preds": {
+          "muse": "D",
+          "qwen4": "D",
+          "gemma4": "D"
+        },
+        "tokens": {
+          "muse": 1354,
+          "qwen4": 466,
+          "gemma4": 5673
+        },
+        "swarm": {
+          "majority_3fam": "D",
+          "mq_agree": true,
+          "judge_muse_3fam": "D",
+          "judge_qwen4_3fam": "D",
+          "judge_gemma4_3fam": "D",
+          "judge_council_mq": "D",
+          "judge_council_3fam_sym": "D",
+          "mq_agree_or_judge_council": "D",
+          "mq_agree_or_sym_council": "D"
+        }
+      },
+      {
+        "idx": 196,
+        "gold": "D",
+        "preds": {
+          "muse": "A",
+          "qwen4": "A",
+          "gemma4": "A"
+        },
+        "tokens": {
+          "muse": 5322,
+          "qwen4": 5502,
+          "gemma4": 5782
+        },
+        "swarm": {
+          "majority_3fam": "A",
+          "mq_agree": true,
+          "judge_muse_3fam": "A",
+          "judge_qwen4_3fam": "A",
+          "judge_gemma4_3fam": "A",
+          "judge_council_mq": "A",
+          "judge_council_3fam_sym": "A",
+          "mq_agree_or_judge_council": "A",
+          "mq_agree_or_sym_council": "A"
+        }
+      },
+      {
+        "idx": 197,
+        "gold": "C",
+        "preds": {
+          "muse": "C",
+          "qwen4": "C",
+          "gemma4": "C"
+        },
+        "tokens": {
+          "muse": 5251,
+          "qwen4": 685,
+          "gemma4": 5795
+        },
+        "swarm": {
+          "majority_3fam": "C",
+          "mq_agree": true,
+          "judge_muse_3fam": "C",
+          "judge_qwen4_3fam": "C",
+          "judge_gemma4_3fam": "C",
+          "judge_council_mq": "C",
+          "judge_council_3fam_sym": "C",
+          "mq_agree_or_judge_council": "C",
+          "mq_agree_or_sym_council": "C"
+        }
+      }
+    ],
+    "aime": [
+      {
+        "idx": 0,
+        "gold": 70,
+        "preds": {
+          "muse": 70,
+          "qwen4": 70,
+          "gemma4": 70
+        },
+        "tokens": {
+          "muse": 1129,
+          "qwen4": 626,
+          "gemma4": 5968
+        },
+        "swarm": {
+          "majority_3fam": 70,
+          "mq_agree": true,
+          "judge_muse_3fam": 70,
+          "judge_qwen4_3fam": 70,
+          "judge_gemma4_3fam": 70,
+          "judge_council_mq": 70,
+          "judge_council_3fam_sym": 70,
+          "mq_agree_or_judge_council": 70,
+          "mq_agree_or_sym_council": 70
+        }
+      },
+      {
+        "idx": 1,
+        "gold": 588,
+        "preds": {
+          "muse": 588,
+          "qwen4": 588,
+          "gemma4": 65
+        },
+        "tokens": {
+          "muse": 7299,
+          "qwen4": 4344,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 588,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 3,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 0,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": 588,
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": 588,
+          "judge_council_3fam_sym": 588,
+          "mq_agree_or_judge_council": 588,
+          "mq_agree_or_sym_council": 588
+        }
+      },
+      {
+        "idx": 2,
+        "gold": 16,
+        "preds": {
+          "muse": 16,
+          "qwen4": 16,
+          "gemma4": 16
+        },
+        "tokens": {
+          "muse": 1468,
+          "qwen4": 1037,
+          "gemma4": 7853
+        },
+        "swarm": {
+          "majority_3fam": 16,
+          "mq_agree": true,
+          "judge_muse_3fam": 16,
+          "judge_qwen4_3fam": 16,
+          "judge_gemma4_3fam": 16,
+          "judge_council_mq": 16,
+          "judge_council_3fam_sym": 16,
+          "mq_agree_or_judge_council": 16,
+          "mq_agree_or_sym_council": 16
+        }
+      },
+      {
+        "idx": 3,
+        "gold": 117,
+        "preds": {
+          "muse": 117,
+          "qwen4": 117,
+          "gemma4": 117
+        },
+        "tokens": {
+          "muse": 1406,
+          "qwen4": 1035,
+          "gemma4": 7905
+        },
+        "swarm": {
+          "majority_3fam": 117,
+          "mq_agree": true,
+          "judge_muse_3fam": 117,
+          "judge_qwen4_3fam": 117,
+          "judge_gemma4_3fam": 117,
+          "judge_council_mq": 117,
+          "judge_council_3fam_sym": 117,
+          "mq_agree_or_judge_council": 117,
+          "mq_agree_or_sym_council": 117
+        }
+      },
+      {
+        "idx": 4,
+        "gold": 279,
+        "preds": {
+          "muse": 279,
+          "qwen4": 279,
+          "gemma4": 8
+        },
+        "tokens": {
+          "muse": 4686,
+          "qwen4": 5544,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 279,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 279,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": 279,
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": 2,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 279,
+          "judge_council_3fam_sym": 279,
+          "mq_agree_or_judge_council": 279,
+          "mq_agree_or_sym_council": 279
+        }
+      },
+      {
+        "idx": 5,
+        "gold": 504,
+        "preds": {
+          "muse": 504,
+          "qwen4": 504,
+          "gemma4": 504
+        },
+        "tokens": {
+          "muse": 1776,
+          "qwen4": 1348,
+          "gemma4": 3573
+        },
+        "swarm": {
+          "majority_3fam": 504,
+          "mq_agree": true,
+          "judge_muse_3fam": 504,
+          "judge_qwen4_3fam": 504,
+          "judge_gemma4_3fam": 504,
+          "judge_council_mq": 504,
+          "judge_council_3fam_sym": 504,
+          "mq_agree_or_judge_council": 504,
+          "mq_agree_or_sym_council": 504
+        }
+      },
+      {
+        "idx": 6,
+        "gold": 821,
+        "preds": {
+          "muse": 821,
+          "qwen4": 725,
+          "gemma4": 8
+        },
+        "tokens": {
+          "muse": 4784,
+          "qwen4": 2773,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 821,
+          "mq_agree": false,
+          "judge_qwen4_3fam": 821,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 6,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": 821,
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": 821,
+          "judge_council_3fam_sym": 821,
+          "mq_agree_or_judge_council": 821,
+          "mq_agree_or_sym_council": 821
+        }
+      },
+      {
+        "idx": 7,
+        "gold": 77,
+        "preds": {
+          "muse": 77,
+          "qwen4": 77,
+          "gemma4": 77
+        },
+        "tokens": {
+          "muse": 2366,
+          "qwen4": 1337,
+          "gemma4": 7866
+        },
+        "swarm": {
+          "majority_3fam": 77,
+          "mq_agree": true,
+          "judge_muse_3fam": 77,
+          "judge_qwen4_3fam": 77,
+          "judge_gemma4_3fam": 77,
+          "judge_council_mq": 77,
+          "judge_council_3fam_sym": 77,
+          "mq_agree_or_judge_council": 77,
+          "mq_agree_or_sym_council": 77
+        }
+      },
+      {
+        "idx": 8,
+        "gold": 62,
+        "preds": {
+          "muse": 62,
+          "qwen4": 62,
+          "gemma4": 1
+        },
+        "tokens": {
+          "muse": 7221,
+          "qwen4": 5098,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 62,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 62,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 0,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": 62,
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": 62,
+          "judge_council_3fam_sym": 62,
+          "mq_agree_or_judge_council": 62,
+          "mq_agree_or_sym_council": 62
+        }
+      },
+      {
+        "idx": 9,
+        "gold": 81,
+        "preds": {
+          "muse": 81,
+          "qwen4": 133,
+          "gemma4": 9
+        },
+        "tokens": {
+          "muse": 7215,
+          "qwen4": 7860,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 81,
+          "mq_agree": false,
+          "judge_qwen4_3fam": 7,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 0,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": 3,
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": 3,
+          "judge_council_3fam_sym": 3,
+          "mq_agree_or_judge_council": 3,
+          "mq_agree_or_sym_council": 3
+        }
+      },
+      {
+        "idx": 10,
+        "gold": 259,
+        "preds": {
+          "muse": 259,
+          "qwen4": 259,
+          "gemma4": 5
+        },
+        "tokens": {
+          "muse": 7239,
+          "qwen4": 6382,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 259,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 259,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 1,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": 259,
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": 259,
+          "judge_council_3fam_sym": 259,
+          "mq_agree_or_judge_council": 259,
+          "mq_agree_or_sym_council": 259
+        }
+      },
+      {
+        "idx": 11,
+        "gold": 510,
+        "preds": {
+          "muse": 510,
+          "qwen4": 510,
+          "gemma4": 55
+        },
+        "tokens": {
+          "muse": 7254,
+          "qwen4": 5208,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 510,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 510,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 39,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": 510,
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": 510,
+          "judge_council_3fam_sym": 510,
+          "mq_agree_or_judge_council": 510,
+          "mq_agree_or_sym_council": 510
+        }
+      },
+      {
+        "idx": 12,
+        "gold": 204,
+        "preds": {
+          "muse": 204,
+          "qwen4": 122,
+          "gemma4": 4
+        },
+        "tokens": {
+          "muse": 7268,
+          "qwen4": 7855,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 204,
+          "mq_agree": false,
+          "judge_qwen4_3fam": 3,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 1,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": 204,
+          "judge_muse_3fam_raw_null": true,
+          "judge_council_mq": 204,
+          "judge_council_3fam_sym": 204,
+          "mq_agree_or_judge_council": 204,
+          "mq_agree_or_sym_council": 204
+        }
+      },
+      {
+        "idx": 13,
+        "gold": 60,
+        "preds": {
+          "muse": null,
+          "qwen4": 64,
+          "gemma4": 3
+        },
+        "tokens": {
+          "muse": 7936,
+          "qwen4": 7936,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 64,
+          "mq_agree": false,
+          "judge_qwen4_3fam": 3,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": 64,
+          "judge_muse_3fam_raw_null": true,
+          "judge_gemma4_3fam": 60,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 64,
+          "judge_council_3fam_sym": 64,
+          "mq_agree_or_judge_council": 64,
+          "mq_agree_or_sym_council": 64
+        }
+      },
+      {
+        "idx": 14,
+        "gold": 735,
+        "preds": {
+          "muse": null,
+          "qwen4": 729,
+          "gemma4": 3
+        },
+        "tokens": {
+          "muse": 7936,
+          "qwen4": 7800,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 729,
+          "mq_agree": false,
+          "judge_qwen4_3fam": 1,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": 729,
+          "judge_muse_3fam_raw_null": true,
+          "judge_gemma4_3fam": 9,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 729,
+          "judge_council_3fam_sym": 729,
+          "mq_agree_or_judge_council": 729,
+          "mq_agree_or_sym_council": 729
+        }
+      },
+      {
+        "idx": 15,
+        "gold": 468,
+        "preds": {
+          "muse": 468,
+          "qwen4": 468,
+          "gemma4": 24
+        },
+        "tokens": {
+          "muse": 1793,
+          "qwen4": 988,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 468,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 468,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": 468,
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": 468,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 468,
+          "judge_council_3fam_sym": 468,
+          "mq_agree_or_judge_council": 468,
+          "mq_agree_or_sym_council": 468
+        }
+      },
+      {
+        "idx": 16,
+        "gold": 49,
+        "preds": {
+          "muse": 49,
+          "qwen4": 49,
+          "gemma4": 49
+        },
+        "tokens": {
+          "muse": 1435,
+          "qwen4": 858,
+          "gemma4": 3858
+        },
+        "swarm": {
+          "majority_3fam": 49,
+          "mq_agree": true,
+          "judge_muse_3fam": 49,
+          "judge_qwen4_3fam": 49,
+          "judge_gemma4_3fam": 49,
+          "judge_council_mq": 49,
+          "judge_council_3fam_sym": 49,
+          "mq_agree_or_judge_council": 49,
+          "mq_agree_or_sym_council": 49
+        }
+      },
+      {
+        "idx": 17,
+        "gold": 82,
+        "preds": {
+          "muse": 82,
+          "qwen4": 0,
+          "gemma4": 1
+        },
+        "tokens": {
+          "muse": 3286,
+          "qwen4": 7936,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 82,
+          "mq_agree": false,
+          "judge_qwen4_3fam": 82,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": 82,
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": 2,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 82,
+          "judge_council_3fam_sym": 82,
+          "mq_agree_or_judge_council": 82,
+          "mq_agree_or_sym_council": 82
+        }
+      },
+      {
+        "idx": 18,
+        "gold": 106,
+        "preds": {
+          "muse": 106,
+          "qwen4": 106,
+          "gemma4": 13
+        },
+        "tokens": {
+          "muse": 1826,
+          "qwen4": 1748,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 106,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 106,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": 106,
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": 13,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 106,
+          "judge_council_3fam_sym": 106,
+          "mq_agree_or_judge_council": 106,
+          "mq_agree_or_sym_council": 106
+        }
+      },
+      {
+        "idx": 19,
+        "gold": 336,
+        "preds": {
+          "muse": null,
+          "qwen4": 240,
+          "gemma4": 2
+        },
+        "tokens": {
+          "muse": 7936,
+          "qwen4": 7177,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 240,
+          "mq_agree": false,
+          "judge_muse_3fam": 240,
+          "judge_muse_3fam_raw_null": true,
+          "judge_qwen4_3fam": 72,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 72,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 240,
+          "judge_council_3fam_sym": 72,
+          "mq_agree_or_judge_council": 240,
+          "mq_agree_or_sym_council": 72
+        }
+      },
+      {
+        "idx": 20,
+        "gold": 293,
+        "preds": {
+          "muse": 293,
+          "qwen4": 293,
+          "gemma4": 24
+        },
+        "tokens": {
+          "muse": 4889,
+          "qwen4": 1907,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 293,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 293,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": 293,
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": 2,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 293,
+          "judge_council_3fam_sym": 293,
+          "mq_agree_or_judge_council": 293,
+          "mq_agree_or_sym_council": 293
+        }
+      },
+      {
+        "idx": 21,
+        "gold": 237,
+        "preds": {
+          "muse": 237,
+          "qwen4": 237,
+          "gemma4": 327
+        },
+        "tokens": {
+          "muse": 1734,
+          "qwen4": 1151,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 237,
+          "mq_agree": true,
+          "judge_muse_3fam": 237,
+          "judge_muse_3fam_raw_null": false,
+          "judge_qwen4_3fam": 237,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 1,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 237,
+          "judge_council_3fam_sym": 237,
+          "mq_agree_or_judge_council": 237,
+          "mq_agree_or_sym_council": 237
+        }
+      },
+      {
+        "idx": 22,
+        "gold": 610,
+        "preds": {
+          "muse": 610,
+          "qwen4": 610,
+          "gemma4": 3
+        },
+        "tokens": {
+          "muse": 7795,
+          "qwen4": 7936,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 610,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 3,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 25,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": 610,
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": 610,
+          "judge_council_3fam_sym": 610,
+          "mq_agree_or_judge_council": 610,
+          "mq_agree_or_sym_council": 610
+        }
+      },
+      {
+        "idx": 23,
+        "gold": 149,
+        "preds": {
+          "muse": 149,
+          "qwen4": 149,
+          "gemma4": 5
+        },
+        "tokens": {
+          "muse": 3766,
+          "qwen4": 2475,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 149,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 149,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": 149,
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": 7,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 149,
+          "judge_council_3fam_sym": 149,
+          "mq_agree_or_judge_council": 149,
+          "mq_agree_or_sym_council": 149
+        }
+      },
+      {
+        "idx": 24,
+        "gold": 907,
+        "preds": {
+          "muse": 907,
+          "qwen4": 528,
+          "gemma4": 907
+        },
+        "tokens": {
+          "muse": 3633,
+          "qwen4": 7898,
+          "gemma4": 7935
+        },
+        "swarm": {
+          "majority_3fam": 907,
+          "mq_agree": false,
+          "judge_qwen4_3fam": 907,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 907,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": 907,
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": 907,
+          "judge_council_3fam_sym": 907,
+          "mq_agree_or_judge_council": 907,
+          "mq_agree_or_sym_council": 907
+        }
+      },
+      {
+        "idx": 25,
+        "gold": 113,
+        "preds": {
+          "muse": 113,
+          "qwen4": 113,
+          "gemma4": 2
+        },
+        "tokens": {
+          "muse": 3459,
+          "qwen4": 2199,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 113,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 113,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": 113,
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": 11,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 113,
+          "judge_council_3fam_sym": 113,
+          "mq_agree_or_judge_council": 113,
+          "mq_agree_or_sym_council": 113
+        }
+      },
+      {
+        "idx": 26,
+        "gold": 19,
+        "preds": {
+          "muse": 19,
+          "qwen4": 19,
+          "gemma4": 2
+        },
+        "tokens": {
+          "muse": 6071,
+          "qwen4": 2822,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 19,
+          "mq_agree": true,
+          "judge_qwen4_3fam": 19,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_muse_3fam": 19,
+          "judge_muse_3fam_raw_null": false,
+          "judge_gemma4_3fam": 0,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_council_mq": 19,
+          "judge_council_3fam_sym": 19,
+          "mq_agree_or_judge_council": 19,
+          "mq_agree_or_sym_council": 19
+        }
+      },
+      {
+        "idx": 27,
+        "gold": 248,
+        "preds": {
+          "muse": 248,
+          "qwen4": 625,
+          "gemma4": 2
+        },
+        "tokens": {
+          "muse": 7256,
+          "qwen4": 7894,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 248,
+          "mq_agree": false,
+          "judge_qwen4_3fam": 16,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 39,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": 248,
+          "judge_muse_3fam_raw_null": true,
+          "judge_council_mq": 248,
+          "judge_council_3fam_sym": 248,
+          "mq_agree_or_judge_council": 248,
+          "mq_agree_or_sym_council": 248
+        }
+      },
+      {
+        "idx": 28,
+        "gold": 104,
+        "preds": {
+          "muse": 104,
+          "qwen4": 1,
+          "gemma4": 196
+        },
+        "tokens": {
+          "muse": 7259,
+          "qwen4": 7936,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 104,
+          "mq_agree": false,
+          "judge_qwen4_3fam": 104,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 2,
+          "judge_gemma4_3fam_raw_null": false,
+          "judge_muse_3fam": 28,
+          "judge_muse_3fam_raw_null": false,
+          "judge_council_mq": 104,
+          "judge_council_3fam_sym": 104,
+          "mq_agree_or_judge_council": 104,
+          "mq_agree_or_sym_council": 104
+        }
+      },
+      {
+        "idx": 29,
+        "gold": 240,
+        "preds": {
+          "muse": 188,
+          "qwen4": 6,
+          "gemma4": 3
+        },
+        "tokens": {
+          "muse": 7841,
+          "qwen4": 7936,
+          "gemma4": 7936
+        },
+        "swarm": {
+          "majority_3fam": 188,
+          "mq_agree": false,
+          "judge_qwen4_3fam": 12,
+          "judge_qwen4_3fam_raw_null": false,
+          "judge_gemma4_3fam": 188,
+          "judge_gemma4_3fam_raw_null": true,
+          "judge_muse_3fam": 188,
+          "judge_muse_3fam_raw_null": true,
+          "judge_council_mq": 188,
+          "judge_council_3fam_sym": 188,
+          "mq_agree_or_judge_council": 188,
+          "mq_agree_or_sym_council": 188
+        }
+      }
+    ]
+  }
+}

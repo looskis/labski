@@ -1,0 +1,200 @@
+{
+  "config": {
+    "model_a": "Qwen/Qwen3-4B",
+    "model_b": "microsoft/Phi-4-mini-reasoning",
+    "bridge_params_m": 49.97,
+    "wire_packet_bytes": 32768,
+    "wire_format": "TARSKIL1",
+    "train_traces": 800,
+    "epochs": 2,
+    "steps": 200,
+    "ckpt_mb": 99.96,
+    "total_wall_s": 3571.4
+  },
+  "final_gates": {
+    "a_from_b": 0.0515,
+    "b_from_a": 0.0483
+  },
+  "train_log": [
+    {
+      "step": 25,
+      "cot_loss": 1.3007,
+      "gate_a_from_b": 0.0496,
+      "gate_b_from_a": 0.0483
+    },
+    {
+      "step": 50,
+      "cot_loss": 1.0871,
+      "gate_a_from_b": 0.051,
+      "gate_b_from_a": 0.0483
+    },
+    {
+      "step": 75,
+      "cot_loss": 0.9464,
+      "gate_a_from_b": 0.0515,
+      "gate_b_from_a": 0.0483
+    },
+    {
+      "step": 100,
+      "cot_loss": 0.9248,
+      "gate_a_from_b": 0.0515,
+      "gate_b_from_a": 0.0483
+    },
+    {
+      "step": 125,
+      "cot_loss": 0.9255,
+      "gate_a_from_b": 0.0515,
+      "gate_b_from_a": 0.0483
+    },
+    {
+      "step": 150,
+      "cot_loss": 0.8987,
+      "gate_a_from_b": 0.0515,
+      "gate_b_from_a": 0.0483
+    },
+    {
+      "step": 175,
+      "cot_loss": 0.955,
+      "gate_a_from_b": 0.0515,
+      "gate_b_from_a": 0.0483
+    },
+    {
+      "step": 200,
+      "cot_loss": 0.9021,
+      "gate_a_from_b": 0.0515,
+      "gate_b_from_a": 0.0483
+    }
+  ],
+  "held_out_cot": {
+    "math500_l45_50": {
+      "n": 50,
+      "rows": {
+        "solo_a": {
+          "k": 9,
+          "n": 50,
+          "pct": 18.0,
+          "ci95": [
+            9.77,
+            30.8
+          ],
+          "wins_vs_own_solo": 0,
+          "losses_vs_own_solo": 0,
+          "mcnemar_p": 1.0,
+          "emergent_0of2": 0,
+          "avg_cot_toks": 751.2,
+          "agg_decode_tps": 112.9
+        },
+        "bridge_a": {
+          "k": 9,
+          "n": 50,
+          "pct": 18.0,
+          "ci95": [
+            9.77,
+            30.8
+          ],
+          "wins_vs_own_solo": 5,
+          "losses_vs_own_solo": 5,
+          "mcnemar_p": 1.0,
+          "emergent_0of2": 5,
+          "avg_cot_toks": 435.8,
+          "agg_decode_tps": 65.6
+        },
+        "solo_b": {
+          "k": 1,
+          "n": 50,
+          "pct": 2.0,
+          "ci95": [
+            0.35,
+            10.5
+          ],
+          "wins_vs_own_solo": 0,
+          "losses_vs_own_solo": 0,
+          "mcnemar_p": 1.0,
+          "emergent_0of2": 0,
+          "avg_cot_toks": 216.4,
+          "agg_decode_tps": 52.3
+        },
+        "bridge_b": {
+          "k": 9,
+          "n": 50,
+          "pct": 18.0,
+          "ci95": [
+            9.77,
+            30.8
+          ],
+          "wins_vs_own_solo": 8,
+          "losses_vs_own_solo": 0,
+          "mcnemar_p": 0.007812,
+          "emergent_0of2": 4,
+          "avg_cot_toks": 574.7,
+          "agg_decode_tps": 94.1
+        }
+      }
+    },
+    "gpqa_diamond_ood_50": {
+      "n": 50,
+      "rows": {
+        "solo_a": {
+          "k": 11,
+          "n": 50,
+          "pct": 22.0,
+          "ci95": [
+            12.75,
+            35.24
+          ],
+          "wins_vs_own_solo": 0,
+          "losses_vs_own_solo": 0,
+          "mcnemar_p": 1.0,
+          "emergent_0of2": 0,
+          "avg_cot_toks": 762.2,
+          "agg_decode_tps": 110.3
+        },
+        "bridge_a": {
+          "k": 12,
+          "n": 50,
+          "pct": 24.0,
+          "ci95": [
+            14.3,
+            37.41
+          ],
+          "wins_vs_own_solo": 7,
+          "losses_vs_own_solo": 6,
+          "mcnemar_p": 1.0,
+          "emergent_0of2": 7,
+          "avg_cot_toks": 763.5,
+          "agg_decode_tps": 110.6
+        },
+        "solo_b": {
+          "k": 5,
+          "n": 50,
+          "pct": 10.0,
+          "ci95": [
+            4.35,
+            21.36
+          ],
+          "wins_vs_own_solo": 0,
+          "losses_vs_own_solo": 0,
+          "mcnemar_p": 1.0,
+          "emergent_0of2": 0,
+          "avg_cot_toks": 172.1,
+          "agg_decode_tps": 47.4
+        },
+        "bridge_b": {
+          "k": 7,
+          "n": 50,
+          "pct": 14.0,
+          "ci95": [
+            6.95,
+            26.19
+          ],
+          "wins_vs_own_solo": 7,
+          "losses_vs_own_solo": 5,
+          "mcnemar_p": 0.774414,
+          "emergent_0of2": 5,
+          "avg_cot_toks": 635.3,
+          "agg_decode_tps": 100.8
+        }
+      }
+    }
+  }
+}
